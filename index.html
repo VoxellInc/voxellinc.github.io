@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voxell, Inc. Open Engineering, Benchmarks & MCP Hub</title>
+  <meta name="description" content="Open CC-BY-4.0 benchmarks, Streamable HTTP MCP servers, and CI tools for Voxell Forge retrieval (voxell.ai) and vciy vulnerability intelligence (vciy.com).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://voxellinc.github.io/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Voxell, Inc. Open Engineering">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Voxell, Inc. Open Engineering, Benchmarks & MCP Hub">
+  <meta property="og:description" content="Open CC-BY-4.0 benchmarks, Streamable HTTP MCP servers, and CI tools for Voxell Forge retrieval (voxell.ai) and vciy vulnerability intelligence (vciy.com).">
+  <meta property="og:url" content="https://voxellinc.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Voxell, Inc. Open Engineering, Benchmarks & MCP Hub">
+  <meta name="twitter:description" content="Open CC-BY-4.0 benchmarks, Streamable HTTP MCP servers, and CI tools for Voxell Forge retrieval (voxell.ai) and vciy vulnerability intelligence (vciy.com).">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://voxell.ai/#organization",
+      "name": "Voxell, Inc.",
+      "url": "https://voxell.ai/",
+      "sameAs": [
+        "https://github.com/VoxellInc",
+        "https://voxellinc.github.io/",
+        "https://vciy.com/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://voxellinc.github.io/#website",
+      "url": "https://voxellinc.github.io/",
+      "name": "Voxell, Inc. Open Engineering, Benchmarks & MCP Hub",
+      "publisher": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Voxell Forge MCP Server",
+      "codeRepository": "https://github.com/VoxellInc/forge-mcp",
+      "programmingLanguage": "TypeScript",
+      "url": "https://voxell.ai/forge/",
+      "author": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "vciy MCP Server & VEX GitHub Action",
+      "codeRepository": "https://github.com/VoxellInc/vciy-mcp",
+      "programmingLanguage": "TypeScript",
+      "url": "https://vciy.com/mcp",
+      "author": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "Enterprise RAG Contradiction & Policy Drift Benchmark",
+      "description": "Open CC-BY-4.0 dataset and evaluator measuring cross-document factual contradictions and temporal policy drift in RAG pipelines.",
+      "url": "https://voxell.ai/compare/rag-contradiction-detection-benchmark/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "Multi-Authority CVE Severity Conflict & NVD Lag Benchmark",
+      "description": "Open CC-BY-4.0 dataset and Go scanner measuring NVD enrichment lag and CNA vs NVD CVSS severity splits across public CVEs.",
+      "url": "https://vciy.com/scoreboard",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://voxellinc.github.io/">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>Voxell, Inc. Open Engineering</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://voxellinc.github.io/" aria-current="page">Overview</a></li>
+          <li><a href="https://voxellinc.github.io/benchmarks/">CC-BY-4.0 Benchmarks</a></li>
+          <li><a href="https://voxellinc.github.io/mcp/">MCP &amp; CI Actions</a></li>
+          <li><a href="https://voxell.ai/">voxell.ai</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+          <li><a href="https://github.com/VoxellInc">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Voxell, Inc. Open Engineering Hub</span>
+        <h1>Reproducible Retrieval Benchmarks, Remote HTTP MCP Servers, and Dated Vulnerability Receipts</h1>
+        <p class="lead">
+          Open-source developer tools, CC-BY-4.0 evaluation datasets, CI verification actions, and technical architecture references bridging <a href="https://voxell.ai/">Voxell AI</a> (<a href="https://voxell.ai/forge/">Voxell Forge</a> GPU-native retrieval and contradiction detection) and <a href="https://vciy.com/">vciy.com</a> (bitemporal, receipt-backed CVE and VEX intelligence).
+        </p>
+        <div class="badge-row">
+          <a href="https://voxell.ai/audit/"><img src="https://api.voxell.ai/badge/voxell.ai.svg" alt="Voxell AI Docs Truth Score"></a>
+          <a href="https://voxell.ai/audit/"><img src="https://api.voxell.ai/badge/vciy.com.svg" alt="vciy Docs Truth Score"></a>
+          <a href="https://vciy.com/vex"><img src="https://app.vciy.com/api/v1/badge/vex?status=pass" alt="vciy VEX Audit Gate"></a>
+          <a href="https://vciy.com/kev"><img src="https://app.vciy.com/api/v1/badge/kev" alt="vciy Live CISA KEV"></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="voxell-estate">
+      <div class="container">
+        <h2>Voxell AI &amp; Forge Retrieval Architecture (<a href="https://voxell.ai/">voxell.ai</a>)</h2>
+        <p class="section-intro">
+          <a href="https://voxell.ai/forge/">Voxell Forge</a> unifies OpenAI-compatible embeddings, structure-aware document ingestion, zero-LLM corpus dialect conditioning, pre-query contradiction holds, two-stage neural reranking, and native Streamable HTTP MCP endpoints under predictable hard-cap billing.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">Platform &amp; MCP</span>
+            <h3>Forge Retrieval, Audit &amp; Remote MCP</h3>
+            <p>Connect coding agents directly to verified technical corpora over Streamable HTTP MCP and audit documentation repositories for cross-page policy drift.</p>
+            <ul class="link-list">
+              <li><a href="https://voxell.ai/">Voxell AI Platform Overview</a></li>
+              <li><a href="https://voxell.ai/forge/">Voxell Forge Cited Answers &amp; Embeddings</a></li>
+              <li><a href="https://voxell.ai/mcp/">Voxell Remote Streamable HTTP MCP Guide</a></li>
+              <li><a href="https://voxell.ai/atlas/">Voxell Atlas Public Documentation Spaces</a></li>
+              <li><a href="https://voxell.ai/audit/">108-Domain AI Documentation Truth Audit</a></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="pill">Retrieval Benchmarks</span>
+            <h3>Public Corpus Retrieval Receipts</h3>
+            <p>Measured dense retrieval recall, neural reranking precision, and latency across scientific literature, prior-art filings, and regulatory disclosures.</p>
+            <ul class="link-list">
+              <li><a href="https://voxell.ai/retrieval/arxiv-papers/">arXiv Scientific Papers Retrieval Benchmark</a></li>
+              <li><a href="https://voxell.ai/retrieval/uspto-patents/">USPTO Technical Prior-Art Retrieval Benchmark</a></li>
+              <li><a href="https://voxell.ai/retrieval/sec-filings/">SEC EDGAR 10-K &amp; 10-Q Financial Retrieval Benchmark</a></li>
+              <li><a href="https://voxell.ai/compare/rag-contradiction-detection-benchmark/">Enterprise RAG Contradiction Detection Benchmark</a></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="pill">Systems &amp; TCO Tools</span>
+            <h3>Systems Engineering &amp; Cost Calculators</h3>
+            <p>Deterministic vector execution notes, low-latency routing architecture, and interactive TCO calculators comparing managed vector and search stacks.</p>
+            <ul class="link-list">
+              <li><a href="https://voxell.ai/engineering/deterministic-embeddings/">Deterministic Embeddings Engineering Deep Dive</a></li>
+              <li><a href="https://voxell.ai/gpu-router/">GPU-Native Packet &amp; Query Router Overview</a></li>
+              <li><a href="https://voxell.ai/mi-go/">mi-go Hardware-Accelerated Routing Architecture</a></li>
+              <li><a href="https://voxell.ai/tools/pinecone-cost-calculator/">Pinecone Serverless Read-Unit &amp; Storage Calculator</a></li>
+              <li><a href="https://voxell.ai/tools/vertex-ai-search-pricing-calculator/">Vertex AI Search Index &amp; Query Pricing Calculator</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vciy-estate">
+      <div class="container">
+        <h2>vciy Receipt-Backed Vulnerability Intelligence (<a href="https://vciy.com/">vciy.com</a>)</h2>
+        <p class="section-intro">
+          <a href="https://vciy.com/">vciy.com</a> indexes public CVEs with bitemporal source receipts across assigning CNAs, NIST NVD, CISA KEV, FIRST EPSS, and public proof-of-concept repositories, pairing multi-authority evidence with immutable <a href="https://vciy.com/vdr">Vulnerability Decision Records</a>.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">Core Index &amp; VEX</span>
+            <h3>KEV Tracking, VEX Gates &amp; Decision Vault</h3>
+            <p>Verify software versions and CycloneDX or OpenVEX attestations against live exploitation evidence before suppressing findings in CI.</p>
+            <ul class="link-list">
+              <li><a href="https://vciy.com/">vciy Bitemporal CVE Receipt Index</a></li>
+              <li><a href="https://vciy.com/kev">Live CISA Known Exploited Vulnerabilities (KEV) Catalog</a></li>
+              <li><a href="https://vciy.com/vex">CycloneDX VEX &amp; OpenVEX Audit Gate</a></li>
+              <li><a href="https://vciy.com/mcp">vciy Remote Streamable HTTP MCP Server</a></li>
+              <li><a href="https://vciy.com/vdr">Immutable Vulnerability Decision Records (VDR)</a></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="pill">Telemetry &amp; Research</span>
+            <h3>Authority Splits, BOD 26-04 &amp; Field Notes</h3>
+            <p>Track NVD enrichment lag, CNA versus NVD severity disagreements, federal remediation mandates, and upstream incomplete-fix analyses.</p>
+            <ul class="link-list">
+              <li><a href="https://vciy.com/scoreboard">CNA vs NVD Multi-Authority Conflict Scoreboard</a></li>
+              <li><a href="https://vciy.com/articles">Practitioner Vulnerability Triage Field Notes</a></li>
+              <li><a href="https://vciy.com/compliance/bod-26-04">CISA BOD 26-04 Federal Remediation Compliance Tracker</a></li>
+              <li><a href="https://vciy.com/vesper">Vesper Sovereign AI Scanner Crusher &amp; Patch Audit</a></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="pill">Appliance Triage</span>
+            <h3>Perimeter &amp; Identity Appliance KEV Guides</h3>
+            <p>Receipt-backed patch precedence and version triage comparisons for high-priority enterprise firewalls, identity engines, and remote-support appliances.</p>
+            <ul class="link-list">
+              <li><a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet FortiOS &amp; FortiManager KEV Patch Triage</a></li>
+              <li><a href="https://vciy.com/compare/cisco-firepower-ise-kev-triage">Cisco Firepower &amp; ISE KEV Patch Triage</a></li>
+              <li><a href="https://vciy.com/compare/beyondtrust-kev-patch-triage">BeyondTrust PRA &amp; Remote Support KEV Patch Triage</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-repositories">
+      <div class="container">
+        <h2>Open-Source Repositories, Benchmarks &amp; CI Actions</h2>
+        <p class="section-intro">
+          Explore reproducible benchmarks on <a href="https://voxellinc.github.io/benchmarks/">/benchmarks/</a> and zero-install coding-agent setup on <a href="https://voxellinc.github.io/mcp/">/mcp/</a>.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Repository</th>
+                <th>Category</th>
+                <th>Primary Documentation &amp; Live Surface</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/forge-mcp">VoxellInc/forge-mcp</a></td>
+                <td>MCP Server (<code>ai.voxell/forge</code>)</td>
+                <td><a href="https://voxell.ai/forge/">voxell.ai/forge/</a> &middot; <a href="https://voxell.ai/mcp/">voxell.ai/mcp/</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/vciy-mcp">VoxellInc/vciy-mcp</a></td>
+                <td>MCP Server (<code>ai.voxell/vciy</code>)</td>
+                <td><a href="https://vciy.com/mcp">vciy.com/mcp</a> &middot; <a href="https://vciy.com/vdr">vciy.com/vdr</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/docs-audit-action">VoxellInc/docs-audit-action</a></td>
+                <td>GitHub Action (Docs Contradiction &amp; GEO)</td>
+                <td><a href="https://voxell.ai/audit/">voxell.ai/audit/</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/vciy-action">VoxellInc/vciy-action</a></td>
+                <td>GitHub Action (CycloneDX / OpenVEX Gate)</td>
+                <td><a href="https://vciy.com/vex">vciy.com/vex</a> &middot; <a href="https://vciy.com/kev">vciy.com/kev</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/rag-contradiction-benchmark">VoxellInc/rag-contradiction-benchmark</a></td>
+                <td>CC-BY-4.0 Dataset &amp; Evaluator</td>
+                <td><a href="https://voxell.ai/compare/rag-contradiction-detection-benchmark/">RAG Contradiction Benchmark Study</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/cve-conflict-benchmark">VoxellInc/cve-conflict-benchmark</a></td>
+                <td>CC-BY-4.0 Dataset &amp; Go Scanner</td>
+                <td><a href="https://vciy.com/scoreboard">vciy Multi-Authority Scoreboard</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/vciy-verify">VoxellInc/vciy-verify</a></td>
+                <td>Go &amp; Rust Triage Verifiers</td>
+                <td><a href="https://vciy.com/articles">vciy Practitioner Field Notes</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/VoxellInc/forge-cookbook">VoxellInc/forge-cookbook</a></td>
+                <td>Colab Notebooks &amp; Agent Skills</td>
+                <td><a href="https://voxell.ai/retrieval/sec-filings/">SEC Filings</a> &middot; <a href="https://voxell.ai/retrieval/uspto-patents/">USPTO</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Voxell Forge &amp; Retrieval</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">Voxell AI Platform</a></li>
+            <li><a href="https://voxell.ai/forge/">Voxell Forge Overview</a></li>
+            <li><a href="https://voxell.ai/mcp/">Forge Remote HTTP MCP</a></li>
+            <li><a href="https://voxell.ai/audit/">AI Documentation Truth Audit</a></li>
+            <li><a href="https://voxell.ai/atlas/">Atlas Public Spaces</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>vciy Vulnerability Receipts</h4>
+          <ul>
+            <li><a href="https://vciy.com/">vciy CVE Index</a></li>
+            <li><a href="https://vciy.com/kev">Live CISA KEV Catalog</a></li>
+            <li><a href="https://vciy.com/vex">CycloneDX &amp; OpenVEX Gate</a></li>
+            <li><a href="https://vciy.com/vdr">Vulnerability Decision Records</a></li>
+            <li><a href="https://vciy.com/scoreboard">CNA vs NVD Conflict Scoreboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Open Artifacts &amp; Feeds</h4>
+          <ul>
+            <li><a href="https://voxellinc.github.io/benchmarks/">CC-BY-4.0 Datasets &amp; Benchmarks</a></li>
+            <li><a href="https://voxellinc.github.io/mcp/">MCP Servers &amp; CI Setup Guide</a></li>
+            <li><a href="https://voxellinc.github.io/llms.txt">Hub llms.txt Index</a></li>
+            <li><a href="https://voxell.ai/llms.txt">voxell.ai/llms.txt</a></li>
+            <li><a href="https://vciy.com/llms.txt">vciy.com/llms.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Published by <a href="https://voxell.ai/">Voxell, Inc.</a> (Delaware corporation, NVIDIA Inception member, California). Open benchmark datasets licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

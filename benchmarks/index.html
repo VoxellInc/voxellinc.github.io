@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open CC-BY-4.0 RAG & CVE Benchmarks | Voxell, Inc.</title>
+  <meta name="description" content="Reproducible CC-BY-4.0 datasets measuring enterprise RAG contradiction detection, arXiv/USPTO/SEC retrieval, and CNA vs NVD CVE severity splits.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://voxellinc.github.io/benchmarks/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Voxell, Inc. Open Engineering">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open CC-BY-4.0 RAG & CVE Benchmarks | Voxell, Inc.">
+  <meta property="og:description" content="Reproducible CC-BY-4.0 datasets measuring enterprise RAG contradiction detection, arXiv/USPTO/SEC retrieval, and CNA vs NVD CVE severity splits.">
+  <meta property="og:url" content="https://voxellinc.github.io/benchmarks/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Open CC-BY-4.0 RAG & CVE Benchmarks | Voxell, Inc.">
+  <meta name="twitter:description" content="Reproducible CC-BY-4.0 datasets measuring enterprise RAG contradiction detection, arXiv/USPTO/SEC retrieval, and CNA vs NVD CVE severity splits.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://voxell.ai/#organization",
+      "name": "Voxell, Inc.",
+      "url": "https://voxell.ai/",
+      "sameAs": [
+        "https://github.com/VoxellInc",
+        "https://voxellinc.github.io/",
+        "https://vciy.com/"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://voxellinc.github.io/benchmarks/#rag-contradiction-benchmark",
+      "name": "Voxell Enterprise RAG Contradiction & Policy Drift Benchmark",
+      "description": "Open CC-BY-4.0 benchmark of 30 enterprise contradiction pairs and zero-auth evaluation harness measuring cross-document factual collisions and temporal policy drift in RAG pipelines.",
+      "url": "https://voxell.ai/compare/rag-contradiction-detection-benchmark/",
+      "sameAs": "https://github.com/VoxellInc/rag-contradiction-benchmark",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "RAG",
+        "contradiction detection",
+        "embeddings",
+        "information retrieval",
+        "policy drift"
+      ],
+      "creator": {
+        "@id": "https://voxell.ai/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://github.com/VoxellInc/rag-contradiction-benchmark"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://voxellinc.github.io/benchmarks/#cve-conflict-benchmark",
+      "name": "vciy Multi-Authority CVE Severity Conflict & NVD Enrichment Lag Dataset",
+      "description": "Open CC-BY-4.0 dataset and Go scanner measuring NIST NVD enrichment lag and assigning CNA vs NVD CVSS severity band splits across public CVEs and CISA KEV entries.",
+      "url": "https://vciy.com/scoreboard",
+      "sameAs": "https://github.com/VoxellInc/cve-conflict-benchmark",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "CVE",
+        "CISA KEV",
+        "NVD",
+        "CVSS",
+        "VEX",
+        "vulnerability management"
+      ],
+      "creator": {
+        "@id": "https://voxell.ai/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://github.com/VoxellInc/cve-conflict-benchmark"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://voxellinc.github.io/">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>Voxell, Inc. Open Engineering</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://voxellinc.github.io/">Overview</a></li>
+          <li><a href="https://voxellinc.github.io/benchmarks/" aria-current="page">CC-BY-4.0 Benchmarks</a></li>
+          <li><a href="https://voxellinc.github.io/mcp/">MCP &amp; CI Actions</a></li>
+          <li><a href="https://voxell.ai/">voxell.ai</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+          <li><a href="https://github.com/VoxellInc">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Open CC-BY-4.0 Datasets &amp; Reproducible Evaluations</span>
+        <h1>Retrieval Precision, Contradiction Detection, and Multi-Authority CVE Conflict Benchmarks</h1>
+        <p class="lead">
+          Every dataset and harness listed on this page is open-licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a> with runnable evaluation scripts, raw CSV or JSON artifacts, and live telemetry on <a href="https://voxell.ai/retrieval/">voxell.ai/retrieval/</a> and <a href="https://vciy.com/scoreboard">vciy.com/scoreboard</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="rag-contradiction">
+      <div class="container">
+        <h2>1. Enterprise RAG Contradiction &amp; Policy Drift Benchmark</h2>
+        <p class="section-intro">
+          Standard top-k vector similarity retrieves superseded runbooks right beside newer security or billing rules because opposite polarity statements share high lexical and semantic overlap. The <a href="https://github.com/VoxellInc/rag-contradiction-benchmark">VoxellInc/rag-contradiction-benchmark</a> suite evaluates whether a retrieval stack surfaces or suppresses conflicting claims before generation.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">CC-BY-4.0 Dataset</span>
+            <h3>30 Enterprise Collision Pairs &amp; Voronoi Telemetry</h3>
+            <p>Covers temporal SLA updates, security posture reversals, pricing schedule amendments, and API deprecation conflicts across 108 audited engineering documentation domains.</p>
+            <ul class="link-list">
+              <li><a href="https://voxell.ai/compare/rag-contradiction-detection-benchmark/">Full Benchmark Methodology &amp; Results</a></li>
+              <li><a href="https://voxell.ai/audit/">108-Domain AI Documentation Truth Leaderboard</a></li>
+              <li><a href="https://voxell.ai/engineering/deterministic-embeddings/">Deterministic Embeddings &amp; Reproducibility</a></li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="pill">Domain Retrieval</span>
+            <h3>Scientific, Prior-Art &amp; Financial Corpora</h3>
+            <p>Reproducible retrieval quality and latency evaluations on multi-column PDFs, structured financial schedules, and dense technical literature.</p>
+            <ul class="link-list">
+              <li><a href="https://voxell.ai/retrieval/arxiv-papers/">arXiv Papers Retrieval Benchmark</a></li>
+              <li><a href="https://voxell.ai/retrieval/uspto-patents/">USPTO Prior-Art Retrieval Benchmark</a></li>
+              <li><a href="https://voxell.ai/retrieval/sec-filings/">SEC EDGAR 10-K &amp; 10-Q Filings Benchmark</a></li>
+              <li><a href="https://voxell.ai/retrieval/nasa-reports/">NASA Technical Reports Retrieval Benchmark</a></li>
+            </ul>
+          </article>
+        </div>
+        <pre><code>git clone https://github.com/VoxellInc/rag-contradiction-benchmark.git
+cd rag-contradiction-benchmark
+# Run keyless contradiction X-Ray probe against https://api.voxell.ai/api/v1/agent/xray
+curl -sS -X POST https://api.voxell.ai/api/v1/agent/xray   -H "Content-Type: application/json"   -d '{"documents":[{"name":"sla-2025.md","text":"P1 incident response target is 4 hours."},{"name":"sla-2026.md","text":"P1 incident response target is 15 minutes across paid tiers."}]}'</code></pre>
+      </div>
+    </section>
+
+    <section id="cve-conflict">
+      <div class="container">
+        <h2>2. Multi-Authority CVE Severity Conflict &amp; NVD Lag Benchmark</h2>
+        <p class="section-intro">
+          Vulnerability scanners that gate remediation solely on NIST NVD base scores miss actively exploited <a href="https://vciy.com/kev">CISA KEV</a> bugs sitting unenriched at null in NVD while vendor CNAs score 8.6 to 10.0. <a href="https://github.com/VoxellInc/cve-conflict-benchmark">VoxellInc/cve-conflict-benchmark</a> publishes the full CSV telemetry and Go verification scanner.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Surface / Artifact</th>
+                <th>Scope</th>
+                <th>Live Reference</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CNA vs NVD Severity Splits</strong></td>
+                <td>Cross-band CVSS disagreements across public CVEs and active KEV entries</td>
+                <td><a href="https://vciy.com/scoreboard">vciy.com/scoreboard</a></td>
+              </tr>
+              <tr>
+                <td><strong>Live CISA KEV Receipt Catalog</strong></td>
+                <td>Dated exploitation entries paired with CNA, NVD, and EPSS evidence</td>
+                <td><a href="https://vciy.com/kev">vciy.com/kev</a></td>
+              </tr>
+              <tr>
+                <td><strong>CISA BOD 26-04 Compliance</strong></td>
+                <td>Federal perimeter and appliance remediation tracking</td>
+                <td><a href="https://vciy.com/compliance/bod-26-04">vciy.com/compliance/bod-26-04</a></td>
+              </tr>
+              <tr>
+                <td><strong>CycloneDX &amp; OpenVEX Gate</strong></td>
+                <td>Automated audit catching KEV conflicts in VEX suppression files</td>
+                <td><a href="https://vciy.com/vex">vciy.com/vex</a></td>
+              </tr>
+              <tr>
+                <td><strong>Incomplete Patch Field Notes</strong></td>
+                <td>Sibling-handler and path-containment analyses with Go/Rust verifiers</td>
+                <td><a href="https://vciy.com/articles">vciy.com/articles</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <pre><code>git clone https://github.com/VoxellInc/cve-conflict-benchmark.git
+cd cve-conflict-benchmark
+go test ./...</code></pre>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Voxell Forge &amp; Retrieval</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">Voxell AI Platform</a></li>
+            <li><a href="https://voxell.ai/forge/">Voxell Forge Overview</a></li>
+            <li><a href="https://voxell.ai/mcp/">Forge Remote HTTP MCP</a></li>
+            <li><a href="https://voxell.ai/audit/">AI Documentation Truth Audit</a></li>
+            <li><a href="https://voxell.ai/atlas/">Atlas Public Spaces</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>vciy Vulnerability Receipts</h4>
+          <ul>
+            <li><a href="https://vciy.com/">vciy CVE Index</a></li>
+            <li><a href="https://vciy.com/kev">Live CISA KEV Catalog</a></li>
+            <li><a href="https://vciy.com/vex">CycloneDX &amp; OpenVEX Gate</a></li>
+            <li><a href="https://vciy.com/vdr">Vulnerability Decision Records</a></li>
+            <li><a href="https://vciy.com/scoreboard">CNA vs NVD Conflict Scoreboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Open Artifacts &amp; Feeds</h4>
+          <ul>
+            <li><a href="https://voxellinc.github.io/benchmarks/">CC-BY-4.0 Datasets &amp; Benchmarks</a></li>
+            <li><a href="https://voxellinc.github.io/mcp/">MCP Servers &amp; CI Setup Guide</a></li>
+            <li><a href="https://voxellinc.github.io/llms.txt">Hub llms.txt Index</a></li>
+            <li><a href="https://voxell.ai/llms.txt">voxell.ai/llms.txt</a></li>
+            <li><a href="https://vciy.com/llms.txt">vciy.com/llms.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Published by <a href="https://voxell.ai/">Voxell, Inc.</a> (Delaware corporation, NVIDIA Inception member, California). Open benchmark datasets licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

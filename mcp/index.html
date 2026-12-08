@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remote Streamable HTTP MCP Servers & GitHub Actions | Voxell, Inc.</title>
+  <meta name="description" content="Zero-install Remote HTTP MCP setup for Voxell Forge (ai.voxell/forge) and vciy CVE/VEX intelligence (ai.voxell/vciy) in Claude Code, Codex, and Cursor.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://voxellinc.github.io/mcp/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Voxell, Inc. Open Engineering">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Remote Streamable HTTP MCP Servers & GitHub Actions | Voxell, Inc.">
+  <meta property="og:description" content="Zero-install Remote HTTP MCP setup for Voxell Forge (ai.voxell/forge) and vciy CVE/VEX intelligence (ai.voxell/vciy) in Claude Code, Codex, and Cursor.">
+  <meta property="og:url" content="https://voxellinc.github.io/mcp/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Remote Streamable HTTP MCP Servers & GitHub Actions | Voxell, Inc.">
+  <meta name="twitter:description" content="Zero-install Remote HTTP MCP setup for Voxell Forge (ai.voxell/forge) and vciy CVE/VEX intelligence (ai.voxell/vciy) in Claude Code, Codex, and Cursor.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://voxell.ai/#organization",
+      "name": "Voxell, Inc.",
+      "url": "https://voxell.ai/",
+      "sameAs": [
+        "https://github.com/VoxellInc",
+        "https://voxellinc.github.io/",
+        "https://vciy.com/"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://voxellinc.github.io/mcp/#forge-mcp",
+      "name": "Voxell Forge Remote Streamable HTTP MCP Server (ai.voxell/forge)",
+      "codeRepository": "https://github.com/VoxellInc/forge-mcp",
+      "url": "https://voxell.ai/mcp/",
+      "programmingLanguage": "TypeScript",
+      "author": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://voxellinc.github.io/mcp/#vciy-mcp",
+      "name": "vciy Vulnerability & VEX Streamable HTTP MCP Server (ai.voxell/vciy)",
+      "codeRepository": "https://github.com/VoxellInc/vciy-mcp",
+      "url": "https://vciy.com/mcp",
+      "programmingLanguage": "TypeScript",
+      "author": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://voxellinc.github.io/mcp/#docs-audit-action",
+      "name": "Voxell Docs Contradiction & GEO Audit GitHub Action",
+      "codeRepository": "https://github.com/VoxellInc/docs-audit-action",
+      "url": "https://voxell.ai/audit/",
+      "author": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://voxellinc.github.io/mcp/#vciy-action",
+      "name": "vciy CycloneDX VEX & CISA KEV GitHub Action",
+      "codeRepository": "https://github.com/VoxellInc/vciy-action",
+      "url": "https://vciy.com/vex",
+      "author": {
+        "@id": "https://voxell.ai/#organization"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://voxellinc.github.io/">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>Voxell, Inc. Open Engineering</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://voxellinc.github.io/">Overview</a></li>
+          <li><a href="https://voxellinc.github.io/benchmarks/">CC-BY-4.0 Benchmarks</a></li>
+          <li><a href="https://voxellinc.github.io/mcp/" aria-current="page">MCP &amp; CI Actions</a></li>
+          <li><a href="https://voxell.ai/">voxell.ai</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+          <li><a href="https://github.com/VoxellInc">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Streamable HTTP MCP &amp; GitHub Actions</span>
+        <h1>Zero-Install Remote MCP Servers and CI Verification Gates for Coding Agents</h1>
+        <p class="lead">
+          Connect Claude Code, OpenAI Codex CLI, Cursor, Windsurf, and VS Code directly to <a href="https://voxell.ai/mcp/">Voxell Forge MCP</a> (<code>ai.voxell/forge</code>) and <a href="https://vciy.com/mcp">vciy MCP</a> (<code>ai.voxell/vciy</code>) over native Streamable HTTP without local container setup, and enforce documentation and <a href="https://vciy.com/vex">VEX</a> gates in GitHub Actions.
+        </p>
+      </div>
+    </section>
+
+    <section id="remote-mcp">
+      <div class="container">
+        <h2>1. Remote Streamable HTTP MCP Setup (Claude Code, Codex &amp; Cursor)</h2>
+        <p class="section-intro">
+          Both servers are published in the official Model Context Protocol Registry under <code>ai.voxell/forge</code> and <code>ai.voxell/vciy</code>. Use the keyless sandbox or public endpoints immediately, or pass a bearer token for private corpora and decision vaults.
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <span class="pill">ai.voxell/forge</span>
+            <h3>Voxell Forge Retrieval &amp; Contradiction X-Ray MCP</h3>
+            <p>Verified library documentation lookup, cited document answers, cross-document contradiction X-Ray audits, retrieval bake-offs, and OpenAI-compatible embeddings.</p>
+            <ul class="link-list">
+              <li>Authenticated endpoint: <code>https://api.voxell.ai/mcp</code></li>
+              <li>Keyless live evaluation: <code>https://api.voxell.ai/mcp/try</code></li>
+              <li>Documentation: <a href="https://voxell.ai/mcp/">voxell.ai/mcp/</a> &middot; <a href="https://voxell.ai/forge/">voxell.ai/forge/</a></li>
+              <li>Leaderboard &amp; Firewall: <a href="https://voxell.ai/audit/">voxell.ai/audit/</a> &middot; <a href="https://voxell.ai/compare/mcp-token-firewall/">MCP Token Firewall</a></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="pill">ai.voxell/vciy</span>
+            <h3>vciy CVE Receipts, Scanner Crusher &amp; VEX MCP</h3>
+            <p>Deterministic multi-authority CVE lookups, exact package version checks, upstream fix-commit sibling audits, CycloneDX/OpenVEX KEV checks, and VDR minting.</p>
+            <ul class="link-list">
+              <li>Streamable HTTP endpoint: <code>https://app.vciy.com/mcp</code> (canonical <code>https://app.vciy.com/api/v1/mcp</code>)</li>
+              <li>Documentation: <a href="https://vciy.com/mcp">vciy.com/mcp</a> &middot; <a href="https://vciy.com/vex">vciy.com/vex</a></li>
+              <li>Intelligence surfaces: <a href="https://vciy.com/kev">vciy.com/kev</a> &middot; <a href="https://vciy.com/vdr">vciy.com/vdr</a> &middot; <a href="https://vciy.com/vesper">vciy.com/vesper</a></li>
+            </ul>
+          </article>
+        </div>
+
+        <h3>Claude Code &amp; OpenAI Codex CLI</h3>
+        <pre><code># Voxell Forge MCP (keyless sandbox or authenticated private spaces)
+claude mcp add --transport http voxell-forge https://api.voxell.ai/mcp/try
+codex mcp add voxell-forge --url https://api.voxell.ai/mcp --bearer-token-env-var FORGE_API_KEY
+
+# vciy Vulnerability &amp; VEX Intelligence MCP
+claude mcp add --transport http vciy https://app.vciy.com/api/v1/mcp
+codex mcp add vciy --url https://app.vciy.com/api/v1/mcp</code></pre>
+
+        <h3>Cursor, Windsurf &amp; VS Code (<code>mcp.json</code>)</h3>
+        <pre><code>{
+  "mcpServers": {
+    "voxell-forge": {
+      "url": "https://api.voxell.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FORGE_API_KEY}"
+      }
+    },
+    "vciy": {
+      "url": "https://app.vciy.com/api/v1/mcp"
+    }
+  }
+}</code></pre>
+      </div>
+    </section>
+
+    <section id="github-actions">
+      <div class="container">
+        <h2>2. GitHub Actions for Documentation Truth &amp; CycloneDX / OpenVEX Gating</h2>
+        <p class="section-intro">
+          Drop zero-secret CI checks into any pull request workflow to block contradictory documentation updates and catch unverified VEX suppressions on active CISA KEV vulnerabilities.
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <span class="pill">VoxellInc/docs-audit-action</span>
+            <h3>Documentation Contradiction &amp; GEO Readiness Gate</h3>
+            <p>Scans Markdown, MDX, and OpenAPI docs in pull requests for cross-page policy contradictions, coding-agent token bloat, and <code>llms.txt</code> readiness, minting live badges backed by <a href="https://voxell.ai/audit/">voxell.ai/audit/</a>.</p>
+            <pre><code>- uses: VoxellInc/docs-audit-action@v1
+  with:
+    docs-path: docs/</code></pre>
+          </article>
+
+          <article class="card">
+            <span class="pill">VoxellInc/vciy-action</span>
+            <h3>CycloneDX VEX, OpenVEX &amp; Scanner KEV Gate</h3>
+            <p>Audits CycloneDX VEX, OpenVEX, CSAF, and Trivy or Grype scanner reports against dated <a href="https://vciy.com/kev">CISA KEV</a>, CNA, NVD, and EPSS receipts from <a href="https://vciy.com/vex">vciy.com/vex</a>.</p>
+            <pre><code>- uses: VoxellInc/vciy-action@v1
+  with:
+    vex-file: bom.vex.json
+    fail-on-kev: 'true'</code></pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Voxell Forge &amp; Retrieval</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">Voxell AI Platform</a></li>
+            <li><a href="https://voxell.ai/forge/">Voxell Forge Overview</a></li>
+            <li><a href="https://voxell.ai/mcp/">Forge Remote HTTP MCP</a></li>
+            <li><a href="https://voxell.ai/audit/">AI Documentation Truth Audit</a></li>
+            <li><a href="https://voxell.ai/atlas/">Atlas Public Spaces</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>vciy Vulnerability Receipts</h4>
+          <ul>
+            <li><a href="https://vciy.com/">vciy CVE Index</a></li>
+            <li><a href="https://vciy.com/kev">Live CISA KEV Catalog</a></li>
+            <li><a href="https://vciy.com/vex">CycloneDX &amp; OpenVEX Gate</a></li>
+            <li><a href="https://vciy.com/vdr">Vulnerability Decision Records</a></li>
+            <li><a href="https://vciy.com/scoreboard">CNA vs NVD Conflict Scoreboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Open Artifacts &amp; Feeds</h4>
+          <ul>
+            <li><a href="https://voxellinc.github.io/benchmarks/">CC-BY-4.0 Datasets &amp; Benchmarks</a></li>
+            <li><a href="https://voxellinc.github.io/mcp/">MCP Servers &amp; CI Setup Guide</a></li>
+            <li><a href="https://voxellinc.github.io/llms.txt">Hub llms.txt Index</a></li>
+            <li><a href="https://voxell.ai/llms.txt">voxell.ai/llms.txt</a></li>
+            <li><a href="https://vciy.com/llms.txt">vciy.com/llms.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Published by <a href="https://voxell.ai/">Voxell, Inc.</a> (Delaware corporation, NVIDIA Inception member, California). Open benchmark datasets licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# Voxell, Inc. Open Engineering, Benchmarks & MCP Hub
+
+> Public developer hub for Voxell, Inc. (Delaware corporation, NVIDIA Inception member, California), linking open CC-BY-4.0 benchmarks, Streamable HTTP MCP servers, and GitHub Actions across Voxell Forge (https://voxell.ai) and vciy vulnerability intelligence (https://vciy.com).
+
+## Hub Pages
+
+- [Overview & Architecture Map](https://voxellinc.github.io/): Deep links into Voxell Forge retrieval, systems engineering, TCO calculators, and vciy bitemporal CVE/VEX intelligence.
+- [Open CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/): Reproducible RAG contradiction detection (`VoxellInc/rag-contradiction-benchmark`), CNA vs NVD CVE severity conflict datasets (`VoxellInc/cve-conflict-benchmark`), and arXiv, USPTO, SEC EDGAR, and NASA NTRS retrieval benchmarks.
+- [Remote Streamable HTTP MCP & CI Actions](https://voxellinc.github.io/mcp/): Setup instructions for `ai.voxell/forge` (`https://api.voxell.ai/mcp`) and `ai.voxell/vciy` (`https://app.vciy.com/api/v1/mcp`), plus `VoxellInc/docs-audit-action` and `VoxellInc/vciy-action`.
+
+## Canonical Domain Authority Maps
+
+- [Voxell Forge llms.txt](https://voxell.ai/llms.txt): Full technical reference for Voxell Forge cited answers, embeddings, contradiction X-Ray, Atlas Spaces, and pricing.
+- [vciy Vulnerability Intelligence llms.txt](https://vciy.com/llms.txt): Full technical reference for vciy bitemporal CVE receipts, CISA KEV tracking, CycloneDX/OpenVEX audits, Vesper patch verification, and Vulnerability Decision Records (VDRs).
+
+## Primary Surfaces
+
+- [Voxell AI Platform](https://voxell.ai/)
+- [Voxell Forge](https://voxell.ai/forge/)
+- [Voxell AI Documentation Truth Audit](https://voxell.ai/audit/)
+- [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
+- [USPTO Retrieval Benchmark](https://voxell.ai/retrieval/uspto-patents/)
+- [SEC EDGAR Retrieval Benchmark](https://voxell.ai/retrieval/sec-filings/)
+- [Deterministic Embeddings](https://voxell.ai/engineering/deterministic-embeddings/)
+- [vciy Bitemporal CVE Index](https://vciy.com/)
+- [Live CISA KEV Catalog](https://vciy.com/kev)
+- [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex)
+- [vciy MCP Server](https://vciy.com/mcp)
+- [Vulnerability Decision Records (VDR)](https://vciy.com/vdr)
+- [CNA vs NVD Conflict Scoreboard](https://vciy.com/scoreboard)
+- [CISA BOD 26-04 Compliance Tracker](https://vciy.com/compliance/bod-26-04)
