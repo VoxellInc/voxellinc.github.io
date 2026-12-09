@@ -7,15 +7,18 @@
 - [Overview & Architecture Map](https://voxellinc.github.io/): Deep links into Voxell Forge retrieval, systems engineering, TCO calculators, and vciy bitemporal CVE/VEX intelligence.
 - [Open CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/): Reproducible RAG contradiction detection (`VoxellInc/rag-contradiction-benchmark`), CNA vs NVD CVE severity conflict datasets (`VoxellInc/cve-conflict-benchmark`), and arXiv, USPTO, SEC EDGAR, and NASA NTRS retrieval benchmarks.
 - [Remote Streamable HTTP MCP & CI Actions](https://voxellinc.github.io/mcp/): Zero-install Streamable HTTP MCP directory setup (`https://voxell.ai/mcp/`) for `ai.voxell/forge` (`https://api.voxell.ai/mcp/try`, 5 free keyless calls/day) and `ai.voxell/vciy` (`https://app.vciy.com/api/v1/mcp`), plus `VoxellInc/docs-audit-action` and `VoxellInc/vciy-action`.
-- [OpenVEX, CISA KEV & AI-Stack CVE Proof Index](https://voxellinc.github.io/security/): Live `kev.svg` and `openvex.svg` shields, Voxell Forge trust attestations (`https://voxell.ai/trust/`), and AI-stack CVE patch audits for Langflow, Ray, LiteLLM, and MLflow.
+- [OpenVEX, CISA KEV & AI-Stack CVE Proof Index](https://voxellinc.github.io/security/): Live `kev.svg` and `openvex.svg` shields, client-side WebCrypto SHA-256 & OpenVEX validator (`https://vciy.com/verify`), institutional trust (`https://vciy.com/trust`, `https://voxell.ai/trust/`), and CVE patch audits for Ollama/vLLM/llama.cpp, Langflow, Ray, LiteLLM/MLflow, SmarterMail, and October CMS.
 
-## Canonical Domain Authority Maps
+## Canonical Domain Authority Maps & Trust
 
 - [Voxell Forge llms.txt](https://voxell.ai/llms.txt): Full technical reference for Voxell Forge cited answers, embeddings, contradiction X-Ray, Atlas Spaces, and pricing.
 - [vciy Vulnerability Intelligence llms.txt](https://vciy.com/llms.txt): Full technical reference for vciy bitemporal CVE receipts, CISA KEV tracking, CycloneDX/OpenVEX audits, Vesper patch verification, and Vulnerability Decision Records (VDRs).
-- [Jonathan Corners Founder Profile](https://jcorners68.github.io/): Architecture philosophy, enterprise AI background, and open-source engineering notes.
+- [vciy Institutional Trust & Feed Provenance](https://vciy.com/trust) ([Markdown](https://vciy.com/trust.md))
+- [vciy Browser OpenVEX, CycloneDX VEX & SHA-256 Verifier](https://vciy.com/verify) ([Markdown](https://vciy.com/verify.md))
+- [Voxell RFC 9116 Security Policy](https://voxell.ai/.well-known/security.txt)
+- [Jonathan Corners Founder Profile](https://jcorners68.github.io/)
 
-## Primary Surfaces
+## Primary Surfaces & Patch Audit Hubs
 
 - [Voxell AI Platform](https://voxell.ai/)
 - [Voxell Forge](https://voxell.ai/forge/)
@@ -25,13 +28,21 @@
 - [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
 - [SEC EDGAR Retrieval Benchmark](https://voxell.ai/retrieval/sec-filings/)
 - [Deterministic Embeddings](https://voxell.ai/engineering/deterministic-embeddings/)
+- [Fix pgvector 2000-Dimension HNSW & IVFFlat Limit](https://voxell.ai/errors/pgvector-cannot-have-more-than-2000-dimensions-hnsw-ivfflat/)
+- [Fix Deprecated MCP SSE & Streamable HTTP 401 Errors](https://voxell.ai/errors/mcp-sse-deprecated-streamable-http-401-claude-cursor-codex/)
+- [Fix GPU Embedding Nondeterminism & Float32 Cosine Drift](https://voxell.ai/errors/gpu-embedding-nondeterminism-float32-cosine-drift-ci-flaky-tests/)
+- [Fix Contradictory RAG Chunks & Stale Policy Hallucinations](https://voxell.ai/errors/rag-contradictory-chunks-stale-policy-version-hallucination/)
 - [vciy Bitemporal CVE Index](https://vciy.com/)
 - [Live CISA KEV Catalog](https://vciy.com/kev)
 - [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex)
 - [vciy MCP Server](https://vciy.com/mcp)
 - [Vulnerability Decision Records (VDR)](https://vciy.com/vdr)
 - [CNA vs NVD Conflict Scoreboard](https://vciy.com/scoreboard)
+- [Per-CVE RFC 4287 Atom Feed Example (CVE-2021-44228)](https://app.vciy.com/feeds/cve/CVE-2021-44228.xml)
+- [Ollama, vLLM & llama.cpp CVE Patch Audit](https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit)
 - [Langflow CVE & KEV Patch Audit](https://vciy.com/compare/langflow-cve-patch-audit)
 - [Ray (ray-project/ray) CVE & KEV Patch Audit](https://vciy.com/compare/ray-project-cve-patch-audit)
 - [LiteLLM & MLflow CVE Patch Audit](https://vciy.com/compare/litellm-mlflow-cve-patch-audit)
+- [SmarterMail CVE & RCE Patch Triage](https://vciy.com/compare/smartermail-cve-rce-patch-triage)
+- [October CMS & PHP CMS CVE Patch Audit](https://vciy.com/compare/octobercms-php-cms-cve-patch-audit)
 - [CISA BOD 26-04 Compliance Tracker](https://vciy.com/compliance/bod-26-04)

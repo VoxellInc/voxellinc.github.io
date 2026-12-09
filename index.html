@@ -163,8 +163,11 @@
             <p>Deterministic vector execution notes, low-latency routing architecture, and interactive TCO calculators comparing managed vector and search stacks.</p>
             <ul class="link-list">
               <li><a href="https://voxell.ai/engineering/deterministic-embeddings/">Deterministic Embeddings Engineering Deep Dive</a></li>
-              <li><a href="https://voxell.ai/gpu-router/">GPU-Native Packet &amp; Query Router Overview</a></li>
-              <li><a href="https://voxell.ai/mi-go/">mi-go Hardware-Accelerated Routing Architecture</a></li>
+              <li><a href="https://voxell.ai/errors/gpu-embedding-nondeterminism-float32-cosine-drift-ci-flaky-tests/">Fix GPU Float32 Embedding Drift &amp; Flaky CI Tests</a></li>
+              <li><a href="https://voxell.ai/errors/pgvector-cannot-have-more-than-2000-dimensions-hnsw-ivfflat/">Fix pgvector 2000-Dimension HNSW &amp; IVFFlat Limit</a></li>
+              <li><a href="https://voxell.ai/errors/mcp-sse-deprecated-streamable-http-401-claude-cursor-codex/">Fix Deprecated MCP SSE &amp; Streamable HTTP 401 Errors</a></li>
+              <li><a href="https://voxell.ai/errors/rag-contradictory-chunks-stale-policy-version-hallucination/">Eliminate Contradictory RAG Chunks &amp; Stale Policy Drift</a></li>
+              <li><a href="https://voxell.ai/.well-known/security.txt">Voxell RFC 9116 Security Disclosure Policy</a></li>
               <li><a href="https://voxell.ai/tools/pinecone-cost-calculator/">Pinecone Serverless Read-Unit &amp; Storage Calculator</a></li>
               <li><a href="https://voxell.ai/tools/vertex-ai-search-pricing-calculator/">Vertex AI Search Index &amp; Query Pricing Calculator</a></li>
             </ul>
@@ -186,10 +189,13 @@
             <p>Verify software versions and CycloneDX or OpenVEX attestations against live exploitation evidence before suppressing findings in CI.</p>
             <ul class="link-list">
               <li><a href="https://vciy.com/">vciy Bitemporal CVE Receipt Index</a></li>
+              <li><a href="https://vciy.com/verify">Browser OpenVEX, CycloneDX VEX &amp; SHA-256 Receipt Verifier</a> (<a href="https://vciy.com/verify.md">MD</a>)</li>
+              <li><a href="https://vciy.com/trust">Institutional Trust, Security &amp; Feed Provenance</a> (<a href="https://vciy.com/trust.md">MD</a>)</li>
               <li><a href="https://vciy.com/kev">Live CISA Known Exploited Vulnerabilities (KEV) Catalog</a></li>
               <li><a href="https://vciy.com/vex">CycloneDX VEX &amp; OpenVEX Audit Gate</a></li>
               <li><a href="https://vciy.com/mcp">vciy Remote Streamable HTTP MCP Server</a></li>
               <li><a href="https://vciy.com/vdr">Immutable Vulnerability Decision Records (VDR)</a></li>
+              <li><a href="https://app.vciy.com/feeds/cve/CVE-2021-44228.xml">Per-CVE RFC 4287 Atom Feeds (Log4Shell Example)</a></li>
             </ul>
           </article>
 
@@ -210,9 +216,12 @@
             <h3>Perimeter &amp; Identity Appliance KEV Guides</h3>
             <p>Receipt-backed patch precedence and version triage comparisons for high-priority enterprise firewalls, identity engines, and remote-support appliances.</p>
             <ul class="link-list">
+              <li><a href="https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit">Ollama, vLLM &amp; llama.cpp CVE Patch Audit</a></li>
               <li><a href="https://vciy.com/compare/langflow-cve-patch-audit">Langflow CVE &amp; KEV Patch Audit</a></li>
               <li><a href="https://vciy.com/compare/ray-project-cve-patch-audit">Ray Cluster CVE &amp; KEV Patch Audit</a></li>
               <li><a href="https://vciy.com/compare/litellm-mlflow-cve-patch-audit">LiteLLM &amp; MLflow CVE Patch Audit</a></li>
+              <li><a href="https://vciy.com/compare/smartermail-cve-rce-patch-triage">SmarterMail RCE &amp; KEV Patch Triage</a></li>
+              <li><a href="https://vciy.com/compare/octobercms-php-cms-cve-patch-audit">October CMS &amp; PHP CMS CVE Patch Audit</a></li>
               <li><a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet FortiOS &amp; FortiManager KEV Patch Triage</a></li>
               <li><a href="https://vciy.com/compare/cisco-firepower-ise-kev-triage">Cisco Firepower &amp; ISE KEV Patch Triage</a></li>
               <li><a href="https://vciy.com/compare/beyondtrust-kev-patch-triage">BeyondTrust PRA &amp; Remote Support KEV Patch Triage</a></li>
@@ -271,7 +280,7 @@
               <tr>
                 <td><a href="https://github.com/VoxellInc/vciy-verify">VoxellInc/vciy-verify</a></td>
                 <td>Go &amp; Rust Triage Verifiers</td>
-                <td><a href="https://vciy.com/articles">vciy Practitioner Field Notes</a></td>
+                <td><a href="https://vciy.com/verify">vciy.com/verify</a> &middot; <a href="https://vciy.com/trust">vciy.com/trust</a></td>
               </tr>
               <tr>
                 <td><a href="https://github.com/VoxellInc/forge-cookbook">VoxellInc/forge-cookbook</a></td>

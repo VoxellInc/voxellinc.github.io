@@ -139,6 +139,10 @@
               <li><a href="https://voxell.ai/compare/rag-contradiction-detection-benchmark/">Full Benchmark Methodology &amp; Results</a></li>
               <li><a href="https://voxell.ai/audit/">108-Domain AI Documentation Truth Leaderboard</a></li>
               <li><a href="https://voxell.ai/engineering/deterministic-embeddings/">Deterministic Embeddings &amp; Reproducibility</a></li>
+              <li><a href="https://voxell.ai/errors/rag-contradictory-chunks-stale-policy-version-hallucination/">Troubleshooting Contradictory RAG Chunks &amp; Stale Policies</a></li>
+              <li><a href="https://voxell.ai/errors/gpu-embedding-nondeterminism-float32-cosine-drift-ci-flaky-tests/">Troubleshooting GPU Float32 Embedding Cosine Drift in CI</a></li>
+              <li><a href="https://voxell.ai/errors/pgvector-cannot-have-more-than-2000-dimensions-hnsw-ivfflat/">Troubleshooting pgvector 2000-Dimension HNSW &amp; IVFFlat Limits</a></li>
+              <li><a href="https://voxell.ai/errors/mcp-sse-deprecated-streamable-http-401-claude-cursor-codex/">Troubleshooting Deprecated MCP SSE &amp; Streamable HTTP 401</a></li>
             </ul>
           </article>
           <article class="card">
@@ -193,8 +197,18 @@ curl -sS -X POST https://api.voxell.ai/api/v1/agent/xray   -H "Content-Type: app
               </tr>
               <tr>
                 <td><strong>CycloneDX &amp; OpenVEX Gate</strong></td>
-                <td>Automated audit catching KEV conflicts in VEX suppression files</td>
-                <td><a href="https://vciy.com/vex">vciy.com/vex</a></td>
+                <td>Automated audit and client-side WebCrypto SHA-256 validator for VEX files</td>
+                <td><a href="https://vciy.com/vex">vciy.com/vex</a> &middot; <a href="https://vciy.com/verify">vciy.com/verify</a></td>
+              </tr>
+              <tr>
+                <td><strong>Institutional Trust &amp; Per-CVE Feeds</strong></td>
+                <td>Feed provenance attestations (<a href="https://voxell.ai/.well-known/security.txt">RFC 9116</a>) and per-CVE Atom feeds</td>
+                <td><a href="https://vciy.com/trust">vciy.com/trust</a> &middot; <a href="https://app.vciy.com/feeds/cve/CVE-2021-44228.xml">CVE-2021-44228.xml</a></td>
+              </tr>
+              <tr>
+                <td><strong>AI-Stack &amp; Server Patch Audits</strong></td>
+                <td>Receipt-backed audits for <a href="https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit">Ollama/vLLM/llama.cpp</a>, <a href="https://vciy.com/compare/smartermail-cve-rce-patch-triage">SmarterMail</a>, and <a href="https://vciy.com/compare/octobercms-php-cms-cve-patch-audit">October CMS</a></td>
+                <td><a href="https://voxellinc.github.io/security/">voxellinc.github.io/security/</a></td>
               </tr>
               <tr>
                 <td><strong>Incomplete Patch Field Notes</strong></td>
