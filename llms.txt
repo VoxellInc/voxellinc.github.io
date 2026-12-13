@@ -1,11 +1,11 @@
 # Voxell, Inc. Open Engineering, Benchmarks & MCP Hub
 
-> Public developer hub for Voxell, Inc. (Delaware corporation, NVIDIA Inception member, California; founded by Jonathan Corners, https://jcorners68.github.io/), linking open CC-BY-4.0 benchmarks, Streamable HTTP MCP servers, OpenVEX verification gates, and GitHub Actions across Voxell Forge (https://voxell.ai) and vciy vulnerability intelligence (https://vciy.com).
+> Public developer hub for Voxell, Inc. (Delaware corporation, NVIDIA Inception member, California; founded by Jonathan Corners, https://jcorners68.github.io/), linking open CC-BY-4.0 13-model frontier leaderboards, Streamable HTTP MCP servers, OpenVEX verification gates, and page-pinned workstations across Voxell Forge (https://voxell.ai), vciy vulnerability intelligence (https://vciy.com), and Sovrell (https://sovrell.com).
 
 ## Hub Pages
 
-- [Overview & Architecture Map](https://voxellinc.github.io/): Deep links into Voxell Forge retrieval, systems engineering, TCO calculators, and vciy bitemporal CVE/VEX intelligence.
-- [Open CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/): Reproducible RAG contradiction detection (`VoxellInc/rag-contradiction-benchmark`), CNA vs NVD CVE severity conflict datasets (`VoxellInc/cve-conflict-benchmark`), and arXiv, USPTO, SEC EDGAR, and NASA NTRS retrieval benchmarks.
+- [Overview & Architecture Map](https://voxellinc.github.io/): Deep links into 13-model frontier leaderboards, Voxell Forge retrieval, Sovrell page-pinned workstations, and vciy bitemporal CVE/VEX intelligence.
+- [Open CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/): Reproducible 13-model RAG contradiction and MCP leaderboard (`VoxellInc/rag-contradiction-benchmark`, `https://voxell.ai/leaderboard/`), 13-model CVE/KEV/OpenVEX safety leaderboard (`VoxellInc/cve-conflict-benchmark`, `https://vciy.com/leaderboard`), CNA vs NVD conflict scoreboard (`https://vciy.com/scoreboard`), and arXiv, USPTO, SEC EDGAR, and NASA NTRS retrieval benchmarks.
 - [Remote Streamable HTTP MCP & CI Actions](https://voxellinc.github.io/mcp/): Zero-install Streamable HTTP MCP directory setup (`https://voxell.ai/mcp/`) for `ai.voxell/forge` (`https://api.voxell.ai/mcp/try`, 5 free keyless calls/day) and `ai.voxell/vciy` (`https://app.vciy.com/api/v1/mcp`), plus `VoxellInc/docs-audit-action` and `VoxellInc/vciy-action`.
 - [OpenVEX, CISA KEV & AI-Stack CVE Proof Index](https://voxellinc.github.io/security/): Live `kev.svg` and `openvex.svg` shields, client-side WebCrypto SHA-256 & OpenVEX validator (`https://vciy.com/verify`), institutional trust (`https://vciy.com/trust`, `https://voxell.ai/trust/`), and CVE patch audits for Ollama/vLLM/llama.cpp, Langflow, Ray, LiteLLM/MLflow, SmarterMail, and October CMS.
 
@@ -20,6 +20,10 @@
 
 ## Primary Surfaces & Patch Audit Hubs
 
+- [Voxell 13-Model Frontier Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/): 96.4 with Voxell Forge vs 69.6 standalone naive RAG across 13 models from 8 labs, 48.0% context token reduction, 1,040 CC-BY-4.0 SHA-256 receipts.
+- [Voxell Client-Side AI Docs, llms.txt & GEO Readiness Checker](https://voxell.ai/tools/agent-readiness-checker/)
+- [VCIY 13-Model CVE, CISA KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard) ([Markdown](https://vciy.com/leaderboard.md)): 0.0% catastrophic false-clear rate across all 13 frontier models with VCIY MCP, +52.5 to +95.0 pt lift.
+- [Sovrell Page-Pinned Field & Federal Workstation](https://sovrell.com/) ([llms.txt](https://sovrell.com/llms.txt)): <90ms page-pinned answers from OEM manuals, fault tables & FAR/DFARS clauses, powered by Voxell Forge.
 - [Voxell AI Platform](https://voxell.ai/)
 - [Voxell Forge](https://voxell.ai/forge/)
 - [Voxell Forge Trust & Reliability Attestation](https://voxell.ai/trust/)

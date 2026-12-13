@@ -119,25 +119,29 @@
         <span class="eyebrow">Open CC-BY-4.0 Datasets &amp; Reproducible Evaluations</span>
         <h1>Retrieval Precision, Contradiction Detection, and Multi-Authority CVE Conflict Benchmarks</h1>
         <p class="lead">
-          Every dataset and harness listed on this page is open-licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a> with runnable evaluation scripts, raw CSV or JSON artifacts, and live telemetry on <a href="https://voxell.ai/retrieval/">voxell.ai/retrieval/</a> and <a href="https://vciy.com/scoreboard">vciy.com/scoreboard</a>.
+          Every dataset and harness listed on this page is open-licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a> with runnable evaluation scripts, SHA-256 JSONL receipts, and live 13-model Dual-Mode leaderboards on <a href="https://voxell.ai/leaderboard/">voxell.ai/leaderboard/</a> and <a href="https://vciy.com/leaderboard">vciy.com/leaderboard</a> alongside <a href="https://vciy.com/scoreboard">vciy.com/scoreboard</a>.
         </p>
       </div>
     </section>
 
     <section id="rag-contradiction">
       <div class="container">
-        <h2>1. Enterprise RAG Contradiction &amp; Policy Drift Benchmark</h2>
+        <h2>1. Enterprise RAG Contradiction &amp; 13-Model Frontier MCP Benchmark</h2>
         <p class="section-intro">
-          Standard top-k vector similarity retrieves superseded runbooks right beside newer security or billing rules because opposite polarity statements share high lexical and semantic overlap. The <a href="https://github.com/VoxellInc/rag-contradiction-benchmark">VoxellInc/rag-contradiction-benchmark</a> suite evaluates whether a retrieval stack surfaces or suppresses conflicting claims before generation.
+          Standard top-k vector similarity retrieves superseded runbooks right beside newer security or billing rules because opposite polarity statements share high lexical and semantic overlap. <a href="https://github.com/VoxellInc/rag-contradiction-benchmark">VoxellInc/rag-contradiction-benchmark</a> evaluates 13 frontier models from 8 labs across <code>1,040</code> SHA-256 receipts, lifting mean composite scores from <code>69.6</code> (standalone naive RAG) to <code>96.4</code> with <a href="https://voxell.ai/leaderboard/">Voxell Forge</a> while cutting context tokens by <code>48.0%</code>.
         </p>
         <div class="grid">
           <article class="card">
             <span class="pill">CC-BY-4.0 Dataset</span>
-            <h3>30 Enterprise Collision Pairs &amp; Voronoi Telemetry</h3>
+            <h3>13-Model Frontier Leaderboard &amp; 30 Collision Pairs</h3>
             <p>Covers temporal SLA updates, security posture reversals, pricing schedule amendments, and API deprecation conflicts across 108 audited engineering documentation domains.</p>
             <ul class="link-list">
+              <li><a href="https://voxell.ai/leaderboard/">Live 13-Model Frontier Contradiction &amp; MCP Leaderboard</a></li>
+              <li><a href="https://voxell.ai/tools/agent-readiness-checker/">Client-Side AI Docs, llms.txt &amp; GEO Readiness Checker</a></li>
+              <li><a href="https://voxell.ai/trust/">Voxell Forge Trust &amp; Reliability Attestation</a></li>
               <li><a href="https://voxell.ai/compare/rag-contradiction-detection-benchmark/">Full Benchmark Methodology &amp; Results</a></li>
               <li><a href="https://voxell.ai/audit/">108-Domain AI Documentation Truth Leaderboard</a></li>
+              <li><a href="https://sovrell.com/">Sovrell &lt;90ms Page-Pinned Field &amp; Federal Workstation</a></li>
               <li><a href="https://voxell.ai/engineering/deterministic-embeddings/">Deterministic Embeddings &amp; Reproducibility</a></li>
               <li><a href="https://voxell.ai/errors/rag-contradictory-chunks-stale-policy-version-hallucination/">Troubleshooting Contradictory RAG Chunks &amp; Stale Policies</a></li>
               <li><a href="https://voxell.ai/errors/gpu-embedding-nondeterminism-float32-cosine-drift-ci-flaky-tests/">Troubleshooting GPU Float32 Embedding Cosine Drift in CI</a></li>
@@ -180,6 +184,11 @@ curl -sS -X POST https://api.voxell.ai/api/v1/agent/xray   -H "Content-Type: app
               </tr>
             </thead>
             <tbody>
+              <tr>
+                <td><strong>13-Model CVE, KEV &amp; OpenVEX Safety Leaderboard</strong></td>
+                <td>Dual-mode evaluation showing <code>0.0%</code> catastrophic false-clear rate across all 13 models with VCIY MCP (<code>+52.5</code> to <code>+95.0</code> pt lift)</td>
+                <td><a href="https://vciy.com/leaderboard">vciy.com/leaderboard</a> &middot; <a href="https://vciy.com/leaderboard.md">MD</a></td>
+              </tr>
               <tr>
                 <td><strong>CNA vs NVD Severity Splits</strong></td>
                 <td>Cross-band CVSS disagreements across public CVEs and active KEV entries</td>
