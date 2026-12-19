@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public Upstream CVE Patch Verification &amp; Sibling-Handler Advisories | Voxell, Inc.</title>
+  <meta name="description" content="Technical index of public VCIY upstream CVE patch verification advisories (vciy-2026-0001 through 0006, 0008, and 0009) documenting incomplete fixes and sibling-handler bypasses.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://voxellinc.github.io/sibling-handler-advisories/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Voxell, Inc. Open Engineering">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Public Upstream CVE Patch Verification &amp; Sibling-Handler Advisories">
+  <meta property="og:description" content="Technical index of public VCIY upstream CVE patch verification advisories documenting incomplete fixes and sibling-handler bypasses.">
+  <meta property="og:url" content="https://voxellinc.github.io/sibling-handler-advisories/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Public Upstream CVE Patch Verification &amp; Sibling-Handler Advisories">
+  <meta name="twitter:description" content="Technical index of public VCIY upstream CVE patch verification advisories documenting incomplete fixes and sibling-handler bypasses.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://voxellinc.github.io/sibling-handler-advisories/#collection",
+      "name": "Public VCIY Upstream CVE Patch Verification & Sibling-Handler Advisories",
+      "url": "https://voxellinc.github.io/sibling-handler-advisories/",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Voxell, Inc.",
+        "url": "https://voxell.ai/"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "url": "https://vciy.com/advisories/vciy-2026-0001", "name": "vciy-2026-0001: orhun/rustypaste CVE-2026-90774 (CWE-22)" },
+          { "@type": "ListItem", "position": 2, "url": "https://vciy.com/advisories/vciy-2026-0002", "name": "vciy-2026-0002: OS4ED/openSIS-Classic CVE-2026-91107 (CWE-639)" },
+          { "@type": "ListItem", "position": 3, "url": "https://vciy.com/advisories/vciy-2026-0003", "name": "vciy-2026-0003: openimsdk/open-im-server CVE-2026-69115 (CWE-862)" },
+          { "@type": "ListItem", "position": 4, "url": "https://vciy.com/advisories/vciy-2026-0004", "name": "vciy-2026-0004: ccfos/nightingale CVE-2026-58167 (CWE-306)" },
+          { "@type": "ListItem", "position": 5, "url": "https://vciy.com/advisories/vciy-2026-0005", "name": "vciy-2026-0005: modoboa/modoboa CVE-2026-56780 (CWE-639)" },
+          { "@type": "ListItem", "position": 6, "url": "https://vciy.com/advisories/vciy-2026-0006", "name": "vciy-2026-0006: 1Panel-dev/CordysCRM CVE-2026-108692 (CWE-862)" },
+          { "@type": "ListItem", "position": 7, "url": "https://vciy.com/advisories/vciy-2026-0008", "name": "vciy-2026-0008: mhdzumair/mediaflow-proxy CVE-2026-100391 (CWE-918)" },
+          { "@type": "ListItem", "position": 8, "url": "https://vciy.com/advisories/vciy-2026-0009", "name": "vciy-2026-0009: givanz/Vvveb CVE-2026-41934 (CWE-434)" }
+        ]
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://voxellinc.github.io/">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>Voxell, Inc. Open Engineering</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://voxellinc.github.io/">Overview</a></li>
+          <li><a href="https://voxellinc.github.io/benchmarks/">Benchmarks</a></li>
+          <li><a href="https://voxellinc.github.io/cve-safety-leaderboard/">CVE Leaderboard</a></li>
+          <li><a href="https://voxellinc.github.io/sibling-handler-advisories/" aria-current="page">CVE Advisories</a></li>
+          <li><a href="https://voxellinc.github.io/kev-patch-audit-guides/">KEV Audits</a></li>
+          <li><a href="https://voxellinc.github.io/mcp/">MCP &amp; CI</a></li>
+          <li><a href="https://voxellinc.github.io/security/">Security &amp; VEX</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Upstream Commit Verification &amp; Coordinated Disclosure</span>
+        <h1>Public VCIY Upstream CVE Patch Verification &amp; Sibling-Handler Advisories</h1>
+        <p class="lead">
+          Version-matching vulnerability scanners mark a CVE resolved the moment a package crosses the nominal patched version tag. Upstream commit audits published at <a href="https://vciy.com/advisories">vciy.com/advisories</a> inspect the actual fix diff and adjacent routes, documenting incomplete CVE patches and unguarded sibling handlers under Voxell's <a href="https://vciy.com/cna">Vulnerability Disclosure Policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="public-advisory-catalog">
+      <div class="container">
+        <h2>Published VCIY Upstream Patch Verification Advisories (8 Public Disclosures)</h2>
+        <p class="section-intro">
+          Every public advisory below includes commit-level evidence, CWE classification, affected version boundaries, and machine-readable syndication via <a href="https://app.vciy.com/feeds/advisories.xml">Atom XML</a> and <a href="https://app.vciy.com/feeds/advisories.ndjson">NDJSON</a> on <a href="https://app.vciy.com/">app.vciy.com</a>.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Advisory ID</th>
+                <th>Upstream Project &amp; CVE</th>
+                <th>CWE &amp; Defect Class</th>
+                <th>Canonical Advisory</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>vciy-2026-0001</code></td>
+                <td><strong>orhun/rustypaste</strong> (<code>CVE-2026-90774</code>)</td>
+                <td><code>CWE-22</code>: Incomplete path traversal fix and sibling path traversal handler</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0001">vciy.com/advisories/vciy-2026-0001</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0002</code></td>
+                <td><strong>OS4ED/openSIS-Classic</strong> (<code>CVE-2026-91107</code>)</td>
+                <td><code>CWE-639</code>: Incomplete fix and residual authorization logic defects (<a href="https://vciy.com/compare/opensis-cve-patch-audit">patch audit</a>)</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0002">vciy.com/advisories/vciy-2026-0002</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0003</code></td>
+                <td><strong>openimsdk/open-im-server</strong> (<code>CVE-2026-69115</code>)</td>
+                <td><code>CWE-862</code>: Incomplete fix missing <code>authverify.CheckAccess</code> and <code>CheckAdmin</code></td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0003">vciy.com/advisories/vciy-2026-0003</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0004</code></td>
+                <td><strong>ccfos/nightingale</strong> (<code>CVE-2026-58167</code>)</td>
+                <td><code>CWE-306</code>: Unauthenticated OpenSearch proxy routes and dashboard annotations</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0004">vciy.com/advisories/vciy-2026-0004</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0005</code></td>
+                <td><strong>modoboa/modoboa</strong> (<code>CVE-2026-56780</code>)</td>
+                <td><code>CWE-639</code>: Missing custom POST action permission checks in REST API (<a href="https://vciy.com/compare/modoboa-cve-patch-audit">patch audit</a>)</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0005">vciy.com/advisories/vciy-2026-0005</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0006</code></td>
+                <td><strong>1Panel-dev/CordysCRM</strong> (<code>CVE-2026-108692</code>)</td>
+                <td><code>CWE-862</code>: Missing permission and scope checks in field source handlers</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0006">vciy.com/advisories/vciy-2026-0006</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0008</code></td>
+                <td><strong>mhdzumair/mediaflow-proxy</strong> (<code>CVE-2026-100391</code>)</td>
+                <td><code>CWE-918</code>: Incomplete SSRF fix missing internal-address validation in HTTP proxy routes</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0008">vciy.com/advisories/vciy-2026-0008</a></td>
+              </tr>
+              <tr>
+                <td><code>vciy-2026-0009</code></td>
+                <td><strong>givanz/Vvveb</strong> (<code>CVE-2026-41934</code>)</td>
+                <td><code>CWE-434</code>: Template extension and executable-content check bypass in code editor</td>
+                <td><a href="https://vciy.com/advisories/vciy-2026-0009">vciy.com/advisories/vciy-2026-0009</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="verification-workflow">
+      <div class="container">
+        <h2>Operationalizing Upstream Patch Audits in CI &amp; Security Reviews</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">Scanner Rebuttals &amp; VEX</span>
+            <h3>Verify Fixes Before Issuing OpenVEX</h3>
+            <p>Combine commit-backed patch verification with <a href="https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper">Trivy &amp; Grype Scanner Noise vs Vesper</a>, generate compliant statements on <a href="https://vciy.com/vex">vciy.com/vex</a>, verify digests locally on <a href="https://vciy.com/verify">vciy.com/verify</a>, and seal <a href="https://vciy.com/vdr">Vulnerability Decision Records</a>.</p>
+          </article>
+          <article class="card">
+            <span class="pill">Live Authority Telemetry</span>
+            <h3>Cross-Check KEV, Scoreboard &amp; Disagreements</h3>
+            <p>Monitor <a href="https://vciy.com/kev/this-week">this week's CISA KEV additions</a>, <a href="https://vciy.com/disagreements">weekly authority disagreements</a>, the <a href="https://vciy.com/scoreboard">CNA vs NVD Conflict Scoreboard</a>, the <a href="https://vciy.com/leaderboard">CVE Safety Leaderboard</a>, <a href="https://vciy.com/mcp">VCIY MCP</a>, and <a href="https://vciy.com/trust">VCIY Trust</a>.</p>
+          </article>
+          <article class="card">
+            <span class="pill">Perimeter Fleet Triage</span>
+            <h3>Enterprise Vendor &amp; Appliance Hubs</h3>
+            <p>Audit network and security appliances with deterministic version boundaries on <a href="https://vciy.com/vendor/cisco">vciy.com/vendor/cisco</a> (<a href="https://vciy.com/compare/cisco-kev-patch-audit">Cisco KEV Patch Audit</a>) and <a href="https://vciy.com/vendor/fortinet">vciy.com/vendor/fortinet</a> (<a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet KEV Patch Triage</a>).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Open Engineering Hubs</h4>
+          <ul>
+            <li><a href="https://voxellinc.github.io/">Overview</a></li>
+            <li><a href="https://voxellinc.github.io/cve-safety-leaderboard/">CVE Safety Leaderboard Guide</a></li>
+            <li><a href="https://voxellinc.github.io/sibling-handler-advisories/">Sibling-Handler Advisories</a></li>
+            <li><a href="https://voxellinc.github.io/kev-patch-audit-guides/">KEV &amp; Vendor Patch Audit Guides</a></li>
+            <li><a href="https://jcorners68.github.io/sibling-handler-advisories/">Founder Architecture Notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>VCIY Advisories &amp; Trust</h4>
+          <ul>
+            <li><a href="https://vciy.com/">vciy.com</a> &middot; <a href="https://app.vciy.com/">app.vciy.com</a></li>
+            <li><a href="https://vciy.com/advisories">All Public VCIY Advisories</a></li>
+            <li><a href="https://vciy.com/trust">Trust &amp; Provenance</a></li>
+            <li><a href="https://vciy.com/verify">OpenVEX &amp; SHA-256 Verifier</a></li>
+            <li><a href="https://vciy.com/mcp">VCIY Security MCP</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Voxell AI</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">Voxell AI Platform</a></li>
+            <li><a href="https://voxell.ai/security/">Voxell Security &amp; Trust</a></li>
+            <li><a href="https://voxell.ai/about/">About Voxell, Inc.</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Published by <a href="https://voxell.ai/">Voxell, Inc.</a> Coordinated disclosure governed by <a href="https://vciy.com/cna">vciy.com/cna</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

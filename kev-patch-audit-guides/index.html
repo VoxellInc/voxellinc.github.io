@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CISA KEV Patch Audit, Vendor Exposure &amp; Scanner Triage Guides | Voxell, Inc.</title>
+  <meta name="description" content="Engineering reference for CISA KEV weekly triage, multi-authority CVE disagreements, Trivy/Grype scanner noise reduction, and Cisco and Fortinet patch audits.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://voxellinc.github.io/kev-patch-audit-guides/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Voxell, Inc. Open Engineering">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CISA KEV Patch Audit, Vendor Exposure &amp; Scanner Triage Guides">
+  <meta property="og:description" content="Engineering reference for CISA KEV weekly triage, multi-authority CVE disagreements, Trivy/Grype scanner noise reduction, and Cisco and Fortinet patch audits.">
+  <meta property="og:url" content="https://voxellinc.github.io/kev-patch-audit-guides/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="CISA KEV Patch Audit, Vendor Exposure &amp; Scanner Triage Guides">
+  <meta name="twitter:description" content="Engineering reference for CISA KEV weekly triage, multi-authority CVE disagreements, Trivy/Grype scanner noise reduction, and Cisco and Fortinet patch audits.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://voxellinc.github.io/kev-patch-audit-guides/#article",
+      "headline": "CISA KEV Patch Audit, Vendor Exposure & Scanner Triage Guides",
+      "url": "https://voxellinc.github.io/kev-patch-audit-guides/",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Organization",
+        "name": "Voxell, Inc.",
+        "url": "https://voxell.ai/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Voxell, Inc.",
+        "url": "https://voxell.ai/"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://voxellinc.github.io/">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>Voxell, Inc. Open Engineering</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://voxellinc.github.io/">Overview</a></li>
+          <li><a href="https://voxellinc.github.io/benchmarks/">Benchmarks</a></li>
+          <li><a href="https://voxellinc.github.io/cve-safety-leaderboard/">CVE Leaderboard</a></li>
+          <li><a href="https://voxellinc.github.io/sibling-handler-advisories/">CVE Advisories</a></li>
+          <li><a href="https://voxellinc.github.io/kev-patch-audit-guides/" aria-current="page">KEV Audits</a></li>
+          <li><a href="https://voxellinc.github.io/mcp/">MCP &amp; CI</a></li>
+          <li><a href="https://voxellinc.github.io/security/">Security &amp; VEX</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Deterministic Version Precedence &amp; Fleet Remediation</span>
+        <h1>CISA KEV Patch Audit, Vendor Exposure &amp; Container Scanner Triage Guides</h1>
+        <p class="lead">
+          Enterprise vulnerability backlogs stall on two opposing failures: unprioritized Trivy and Grype package noise across unexploited dependencies, and missed patch train boundaries on actively exploited perimeter appliances. <a href="https://vciy.com/">vciy.com</a> and the <a href="https://app.vciy.com/">VCIY Evidence Console</a> pair dated multi-authority receipts with deterministic version verification.
+        </p>
+      </div>
+    </section>
+
+    <section id="weekly-kev-and-disagreements">
+      <div class="container">
+        <h2>Weekly CISA KEV Additions, NVD Lag &amp; Scanner Noise Reduction</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">Active Exploitation Clock</span>
+            <h3><a href="https://vciy.com/kev/this-week">Added to CISA KEV This Week</a></h3>
+            <p>Track newly mandated CISA Known Exploited Vulnerabilities with federal due dates, vendor patch links, and full catalog coverage at <a href="https://vciy.com/kev">vciy.com/kev</a> and <a href="https://vciy.com/compliance/bod-26-04">BOD 26-04 compliance</a>.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">Authority Conflict Digests</span>
+            <h3><a href="https://vciy.com/disagreements">Weekly Multi-Authority CVE Disagreements</a></h3>
+            <p>Inspect weekly digests where assigning CNAs, NIST NVD, and CISA KEV diverge on severity or status, alongside live corpus metrics on the <a href="https://vciy.com/scoreboard">CNA vs NVD Conflict Scoreboard</a> and <a href="https://vciy.com/compare/nvd-enrichment-lag-vs-bitemporal-cve-receipts">NVD Enrichment Lag vs Bitemporal Receipts</a>.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">Container &amp; CI Triage</span>
+            <h3><a href="https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper">Trivy &amp; Grype Scanner Noise vs Vesper</a></h3>
+            <p>Convert noisy container scan outputs into receipt-backed <a href="https://vciy.com/vex">OpenVEX &amp; CycloneDX suppressions</a>, validate SHA-256 digests in the browser on <a href="https://vciy.com/verify">vciy.com/verify</a>, and replace ad-hoc trackers (<a href="https://vciy.com/compare/spreadsheets-vs-vulnerability-decision-records">Spreadsheets vs VDRs</a>) with immutable <a href="https://vciy.com/vdr">Vulnerability Decision Records</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vendor-and-compare-matrix">
+      <div class="container">
+        <h2>Enterprise Vendor Exposure Hubs &amp; Appliance Patch Triage Guides</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Vendor / Stack</th>
+                <th>Vendor Exposure &amp; KEV Deadlines Hub</th>
+                <th>Deep-Dive Patch Audit &amp; Triage Comparison</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cisco Systems</strong> (FTD, FMC, ISE, IMC, IOS XE)</td>
+                <td><a href="https://vciy.com/vendor/cisco">vciy.com/vendor/cisco</a></td>
+                <td><a href="https://vciy.com/compare/cisco-kev-patch-audit">Cisco KEV Patch Audit</a> &middot; <a href="https://vciy.com/compare/cisco-firepower-ise-kev-triage">Firepower &amp; ISE Triage</a></td>
+              </tr>
+              <tr>
+                <td><strong>Fortinet</strong> (FortiOS, FortiManager, FortiProxy)</td>
+                <td><a href="https://vciy.com/vendor/fortinet">vciy.com/vendor/fortinet</a></td>
+                <td><a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet FortiOS &amp; FortiManager KEV Patch Triage</a></td>
+              </tr>
+              <tr>
+                <td><strong>BeyondTrust</strong> (PRA &amp; Remote Support)</td>
+                <td><a href="https://vciy.com/vendor/beyondtrust">vciy.com/vendor/beyondtrust</a></td>
+                <td><a href="https://vciy.com/compare/beyondtrust-kev-patch-triage">BeyondTrust KEV Patch Triage</a></td>
+              </tr>
+              <tr>
+                <td><strong>Enterprise Infrastructure Vendors</strong></td>
+                <td><a href="https://vciy.com/vendor/microsoft">Microsoft</a> &middot; <a href="https://vciy.com/vendor/ivanti">Ivanti</a> &middot; <a href="https://vciy.com/vendor/vmware">VMware</a> &middot; <a href="https://vciy.com/vendor/apache">Apache</a> &middot; <a href="https://vciy.com/vendor/linux">Linux</a></td>
+                <td><a href="https://vciy.com/advisories">VCIY Upstream Advisories</a> &middot; <a href="https://vciy.com/leaderboard">13-Model CVE Safety Leaderboard</a></td>
+              </tr>
+              <tr>
+                <td><strong>AI &amp; ML Serving Stacks</strong></td>
+                <td><a href="https://vciy.com/mcp">VCIY Streamable HTTP MCP</a> &middot; <a href="https://vciy.com/trust">VCIY Trust</a></td>
+                <td><a href="https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit">Ollama, vLLM &amp; llama.cpp</a> &middot; <a href="https://vciy.com/compare/langflow-cve-patch-audit">Langflow</a> &middot; <a href="https://vciy.com/compare/ray-project-cve-patch-audit">Ray</a> &middot; <a href="https://vciy.com/compare/litellm-mlflow-cve-patch-audit">LiteLLM &amp; MLflow</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Open Engineering Hubs</h4>
+          <ul>
+            <li><a href="https://voxellinc.github.io/">Overview</a></li>
+            <li><a href="https://voxellinc.github.io/cve-safety-leaderboard/">CVE Safety Leaderboard Guide</a></li>
+            <li><a href="https://voxellinc.github.io/sibling-handler-advisories/">Sibling-Handler Advisories</a></li>
+            <li><a href="https://voxellinc.github.io/kev-patch-audit-guides/">KEV &amp; Vendor Patch Audit Guides</a></li>
+            <li><a href="https://jcorners68.github.io/kev-patch-audit-guides/">Founder Architecture Notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>VCIY Hubs</h4>
+          <ul>
+            <li><a href="https://vciy.com/">vciy.com</a> &middot; <a href="https://app.vciy.com/">app.vciy.com</a></li>
+            <li><a href="https://vciy.com/kev/this-week">KEV This Week</a> &middot; <a href="https://vciy.com/disagreements">Disagreements</a></li>
+            <li><a href="https://vciy.com/vendor/cisco">Cisco Hub</a> &middot; <a href="https://vciy.com/vendor/fortinet">Fortinet Hub</a></li>
+            <li><a href="https://vciy.com/verify">OpenVEX Verifier</a> &middot; <a href="https://vciy.com/trust">Trust</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Voxell AI</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">Voxell AI Platform</a></li>
+            <li><a href="https://voxell.ai/forge/guides/stop-mcp-context-window-burn-claude-cursor/">Stop MCP Context-Window Burn</a></li>
+            <li><a href="https://voxell.ai/compare/forgegui-vs-voxell-forge-mcp/">forgegui vs Voxell Forge MCP</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Published by <a href="https://voxell.ai/">Voxell, Inc.</a></p>
+    </div>
+  </footer>
+</body>
+</html>
