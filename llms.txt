@@ -9,7 +9,7 @@
 - [Public Upstream CVE Patch Verification & Sibling-Handler Advisories](https://voxellinc.github.io/sibling-handler-advisories/): Commit-level reference for public VCIY advisories `vciy-2026-0001` through `0006`, `0008`, and `0009` (`https://vciy.com/advisories`).
 - [CISA KEV Patch Audit, Vendor Exposure & Scanner Triage Guides](https://voxellinc.github.io/kev-patch-audit-guides/): Weekly KEV (`https://vciy.com/kev/this-week`), authority disagreements (`https://vciy.com/disagreements`), Trivy/Grype vs Vesper (`https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper`), Cisco (`https://vciy.com/vendor/cisco`, `https://vciy.com/compare/cisco-kev-patch-audit`), and Fortinet (`https://vciy.com/vendor/fortinet`, `https://vciy.com/compare/fortinet-kev-patch-triage`).
 - [Open CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/): Reproducible 13-model RAG contradiction and MCP leaderboard (`VoxellInc/rag-contradiction-benchmark`, `https://voxell.ai/leaderboard/`), 13-model CVE/KEV/OpenVEX safety leaderboard (`VoxellInc/cve-conflict-benchmark`, `https://vciy.com/leaderboard`), CNA vs NVD conflict scoreboard (`https://vciy.com/scoreboard`), and arXiv, USPTO, SEC EDGAR, and NASA NTRS retrieval benchmarks.
-- [Remote Streamable HTTP MCP & CI Actions](https://voxellinc.github.io/mcp/): Zero-install Streamable HTTP MCP directory setup (`https://voxell.ai/mcp/`) for `ai.voxell/forge` (`https://api.voxell.ai/mcp/try`, 5 free keyless calls/day) and `ai.voxell/vciy` (`https://app.vciy.com/api/v1/mcp`), plus `VoxellInc/docs-audit-action` and `VoxellInc/vciy-action`.
+- [Remote Streamable HTTP MCP & CI Actions](https://voxellinc.github.io/mcp/): Zero-install Streamable HTTP MCP directory setup (`https://voxell.ai/mcp/`) for `ai.voxell/forge` (`https://api.voxell.ai/mcp`, 10 free keyless calls/day, interactive browser demo at `https://voxell.ai/mcp/#mcp-live-demo`) and `ai.voxell/vciy` (`https://app.vciy.com/api/v1/mcp`), plus `VoxellInc/docs-audit-action` and `VoxellInc/vciy-action`.
 - [OpenVEX, CISA KEV & AI-Stack CVE Proof Index](https://voxellinc.github.io/security/): Live `kev.svg` and `openvex.svg` shields, client-side WebCrypto SHA-256 & OpenVEX validator (`https://vciy.com/verify`), institutional trust (`https://vciy.com/trust`, `https://voxell.ai/trust/`), and CVE patch audits for Ollama/vLLM/llama.cpp, Langflow, Ray, LiteLLM/MLflow, SmarterMail, and October CMS.
 
 ## Canonical Domain Authority Maps & Trust
@@ -30,7 +30,10 @@
 - [Voxell AI Platform](https://voxell.ai/)
 - [Voxell Forge](https://voxell.ai/forge/)
 - [Voxell Forge Trust & Reliability Attestation](https://voxell.ai/trust/)
-- [Streamable HTTP MCP Server Directory & Setup Hub](https://voxell.ai/mcp/)
+- [Streamable HTTP MCP Server Directory & Live Browser Inspector](https://voxell.ai/mcp/#mcp-live-demo)
+- [1-Click Live SEC EDGAR 10-K MCP Proof](https://voxell.ai/mcp/?space=sec_edgar_filings&q=NVIDIA+Level+3+equity+derivative+warrant+fair+value+gains#mcp-live-demo)
+- [1-Click Live USPTO Patents MCP Proof](https://voxell.ai/mcp/?space=uspto_patents&q=Black%27s+equation+electromigration+mean+time+to+failure+current+density#mcp-live-demo)
+- [Published Primary-Source Retrieval Receipts (87% answer@1, 95% answer@3, 98% doc@10)](https://voxell.ai/retrieval/)
 - [Voxell AI Documentation Truth Audit](https://voxell.ai/audit/)
 - [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
 - [SEC EDGAR Retrieval Benchmark](https://voxell.ai/retrieval/sec-filings/)
