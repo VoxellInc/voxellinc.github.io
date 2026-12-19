@@ -111,6 +111,49 @@
       </div>
     </section>
 
+    <section id="live-mcp-runner">
+      <div class="container">
+        <div class="card" style="border: 2px solid var(--accent);">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.5rem;margin-bottom:0.5rem;">
+            <h2 style="margin:0;font-size:1.3rem;">Live Primary-Source Streamable HTTP MCP Runner (980,885 Passages)</h2>
+            <span id="ghio-mcp-status" class="pill" style="margin:0;">READY // POST https://api.voxell.ai/mcp</span>
+          </div>
+          <p style="margin:0 0 0.75rem;color:var(--muted);font-size:0.95rem;">
+            Click a preset or enter any technical query to execute a live JSON-RPC 2.0 <code>tools/call</code> against <code>https://api.voxell.ai/mcp</code> right in your browser (zero login, 10 free calls/day).
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.75rem;">
+            <button type="button" class="ghio-preset" data-space="sec_edgar_filings" data-q="NVIDIA Level 3 equity derivative warrant fair value gains" style="font-family:monospace;font-size:0.78rem;padding:0.38rem 0.7rem;border-radius:6px;border:1px solid var(--border);background:var(--bg-subtle);color:var(--text);cursor:pointer;">SEC EDGAR: NVIDIA Warrant Fair Value</button>
+            <button type="button" class="ghio-preset" data-space="uspto_patents" data-q="Black's equation electromigration mean time to failure current density" style="font-family:monospace;font-size:0.78rem;padding:0.38rem 0.7rem;border-radius:6px;border:1px solid var(--border);background:var(--bg-subtle);color:var(--text);cursor:pointer;">USPTO: Electromigration Equation</button>
+            <button type="button" class="ghio-preset" data-space="nasa_technical_reports" data-q="cryogenic liquid hydrogen zero boil-off active cooling" style="font-family:monospace;font-size:0.78rem;padding:0.38rem 0.7rem;border-radius:6px;border:1px solid var(--border);background:var(--bg-subtle);color:var(--text);cursor:pointer;">NASA NTRS: Cryogenic Boil-Off</button>
+            <button type="button" class="ghio-preset" data-space="industry_technical_papers" data-q="speculative decoding acceptance rate draft model verification" style="font-family:monospace;font-size:0.78rem;padding:0.38rem 0.7rem;border-radius:6px;border:1px solid var(--border);background:var(--bg-subtle);color:var(--text);cursor:pointer;">arXiv: Speculative Decoding</button>
+          </div>
+          <form id="ghio-mcp-form" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.85rem;">
+            <select id="ghio-mcp-space" aria-label="Target primary-source Space" style="font-family:monospace;font-size:0.82rem;padding:0.5rem 0.65rem;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);">
+              <option value="sec_edgar_filings">sec_edgar_filings (SEC 10-K/10-Q)</option>
+              <option value="uspto_patents">uspto_patents (USPTO Patents)</option>
+              <option value="nasa_technical_reports">nasa_technical_reports (NASA NTRS)</option>
+              <option value="industry_technical_papers">industry_technical_papers (arXiv)</option>
+            </select>
+            <input id="ghio-mcp-q" type="text" value="NVIDIA Level 3 equity derivative warrant fair value gains" maxlength="400" aria-label="MCP query" required style="flex:1 1 18rem;font-size:0.9rem;padding:0.5rem 0.75rem;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);">
+            <button type="submit" style="font-weight:600;font-size:0.88rem;padding:0.5rem 1rem;border-radius:6px;border:0;background:var(--accent);color:#fff;cursor:pointer;">Run Live MCP Call -&gt;</button>
+          </form>
+          <pre style="margin:0 0 0.85rem;max-height:18rem;overflow-y:auto;white-space:pre-wrap;word-break:break-word;"><code id="ghio-mcp-out">Click "Run Live MCP Call" or any preset above to query https://api.voxell.ai/mcp live from GitHub Pages.</code></pre>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.65rem;font-size:0.86rem;">
+            <code id="ghio-mcp-cmd">claude mcp add --transport http sec-edgar https://voxell.ai/s/sec_edgar_filings/mcp</code>
+            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+              <a href="https://voxell.ai/mcp/codex-claude-cursor-setup/">Codex, Claude &amp; Cursor Setup Guide</a>
+              &middot;
+              <a href="https://voxell.ai/compare/forgegui-vs-voxell-forge-mcp/">forgegui vs Voxell Forge MCP</a>
+              &middot;
+              <a href="https://voxell.ai/demos/">Live GPU Demos</a>
+              &middot;
+              <a href="https://dash.voxell.ai/billing/guest-checkout?sku=topup_10&amp;ref=ghio_mcp">1-Click $10 Pack -&gt;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="remote-mcp">
       <div class="container">
         <h2>1. Remote Streamable HTTP MCP Setup (Claude Code, Codex &amp; Cursor)</h2>
@@ -243,5 +286,55 @@ codex mcp add vciy --url https://app.vciy.com/api/v1/mcp</code></pre>
       <p>Published by <a href="https://voxell.ai/">Voxell, Inc.</a> (Delaware corporation, NVIDIA Inception member, California). Open benchmark datasets licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
     </div>
   </footer>
+  <script>
+  (function () {
+    var form = document.getElementById('ghio-mcp-form');
+    var spEl = document.getElementById('ghio-mcp-space');
+    var qEl = document.getElementById('ghio-mcp-q');
+    var outEl = document.getElementById('ghio-mcp-out');
+    var stEl = document.getElementById('ghio-mcp-status');
+    var cmdEl = document.getElementById('ghio-mcp-cmd');
+    var aliases = { sec_edgar_filings: 'sec-edgar', uspto_patents: 'uspto', nasa_technical_reports: 'nasa', industry_technical_papers: 'arxiv' };
+    function syncCmd() {
+      if (!spEl || !cmdEl) return;
+      var sp = spEl.value;
+      cmdEl.textContent = 'claude mcp add --transport http ' + (aliases[sp] || sp) + ' https://voxell.ai/s/' + sp + '/mcp';
+    }
+    function runCall() {
+      if (!spEl || !qEl || !outEl || !stEl) return;
+      syncCmd();
+      var t0 = performance.now();
+      stEl.textContent = 'CALLING https://api.voxell.ai/mcp ...';
+      outEl.textContent = 'Executing live Streamable HTTP MCP search_verified_docs ...';
+      fetch('https://api.voxell.ai/mcp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          jsonrpc: '2.0',
+          id: 1,
+          method: 'tools/call',
+          params: { name: 'search_verified_docs', arguments: { space: spEl.value, query: qEl.value.trim(), top_k: 3 } }
+        })
+      }).then(function (r) {
+        stEl.textContent = 'HTTP ' + r.status + ' // ' + Math.round(performance.now() - t0) + ' ms';
+        return r.json();
+      }).then(function (d) {
+        outEl.textContent = (d && d.result && d.result.content && d.result.content[0] && d.result.content[0].text) ? d.result.content[0].text : JSON.stringify(d, null, 2);
+      }).catch(function (err) {
+        stEl.textContent = 'NETWORK ERROR';
+        outEl.textContent = String(err);
+      });
+    }
+    if (spEl) spEl.addEventListener('change', syncCmd);
+    if (form) form.addEventListener('submit', function (e) { e.preventDefault(); runCall(); });
+    document.querySelectorAll('.ghio-preset').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (spEl) spEl.value = b.getAttribute('data-space');
+        if (qEl) qEl.value = b.getAttribute('data-q');
+        runCall();
+      });
+    });
+  })();
+  </script>
 </body>
 </html>
