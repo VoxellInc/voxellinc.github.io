@@ -137,7 +137,19 @@
             <input id="ghio-mcp-q" type="text" value="NVIDIA Level 3 equity derivative warrant fair value gains" maxlength="400" aria-label="MCP query" required style="flex:1 1 18rem;font-size:0.9rem;padding:0.5rem 0.75rem;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);">
             <button type="submit" style="font-weight:600;font-size:0.88rem;padding:0.5rem 1rem;border-radius:6px;border:0;background:var(--accent);color:#fff;cursor:pointer;">Run Live MCP Call -&gt;</button>
           </form>
-          <pre style="margin:0 0 0.85rem;max-height:18rem;overflow-y:auto;white-space:pre-wrap;word-break:break-word;"><code id="ghio-mcp-out">Click "Run Live MCP Call" or any preset above to query https://api.voxell.ai/mcp live from GitHub Pages.</code></pre>
+          <pre style="margin:0 0 0.85rem;max-height:18rem;overflow-y:auto;white-space:pre-wrap;word-break:break-word;"><code id="ghio-mcp-out">{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "search_verified_docs",
+    "arguments": {
+      "space": "sec_edgar_filings",
+      "query": "NVIDIA Level 3 equity derivative warrant fair value gains",
+      "top_k": 3
+    }
+  }
+}</code></pre>
           <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.65rem;font-size:0.86rem;">
             <code id="ghio-mcp-cmd">claude mcp add --transport http sec-edgar https://voxell.ai/s/sec_edgar_filings/mcp</code>
             <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
@@ -300,32 +312,23 @@ codex mcp add vciy --url https://app.vciy.com/api/v1/mcp</code></pre>
       var sp = spEl.value;
       cmdEl.textContent = 'claude mcp add --transport http ' + (aliases[sp] || sp) + ' https://voxell.ai/s/' + sp + '/mcp';
     }
-    function runCall() {
-      if (!spEl || !qEl || !outEl || !stEl) return;
+    function syncPreview() {
       syncCmd();
-      var t0 = performance.now();
-      stEl.textContent = 'CALLING https://api.voxell.ai/mcp ...';
-      outEl.textContent = 'Executing live Streamable HTTP MCP search_verified_docs ...';
-      fetch('https://api.voxell.ai/mcp', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          jsonrpc: '2.0',
-          id: 1,
-          method: 'tools/call',
-          params: { name: 'search_verified_docs', arguments: { space: spEl.value, query: qEl.value.trim(), top_k: 3 } }
-        })
-      }).then(function (r) {
-        stEl.textContent = 'HTTP ' + r.status + ' // ' + Math.round(performance.now() - t0) + ' ms';
-        return r.json();
-      }).then(function (d) {
-        outEl.textContent = (d && d.result && d.result.content && d.result.content[0] && d.result.content[0].text) ? d.result.content[0].text : JSON.stringify(d, null, 2);
-      }).catch(function (err) {
-        stEl.textContent = 'NETWORK ERROR';
-        outEl.textContent = String(err);
-      });
+      if (!spEl || !qEl || !outEl) return;
+      outEl.textContent = JSON.stringify({
+        jsonrpc: '2.0',
+        id: 1,
+        method: 'tools/call',
+        params: { name: 'search_verified_docs', arguments: { space: spEl.value, query: qEl.value.trim(), top_k: 3 } }
+      }, null, 2);
     }
-    if (spEl) spEl.addEventListener('change', syncCmd);
+    function runCall() {
+      if (!spEl || !qEl) return;
+      syncPreview();
+      window.location.href = 'https://voxell.ai/mcp/?space=' + encodeURIComponent(spEl.value) + '&q=' + encodeURIComponent(qEl.value.trim()) + '#mcp-live-demo';
+    }
+    if (spEl) spEl.addEventListener('change', syncPreview);
+    if (qEl) qEl.addEventListener('input', syncPreview);
     if (form) form.addEventListener('submit', function (e) { e.preventDefault(); runCall(); });
     document.querySelectorAll('.ghio-preset').forEach(function (b) {
       b.addEventListener('click', function () {
