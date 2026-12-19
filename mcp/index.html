@@ -124,9 +124,9 @@
             <h3>Voxell Forge Retrieval &amp; Contradiction X-Ray MCP</h3>
             <p>Verified library documentation lookup, cited document answers, cross-document contradiction X-Ray audits, retrieval bake-offs, and OpenAI-compatible embeddings.</p>
             <ul class="link-list">
-              <li>Authenticated endpoint: <code>https://api.voxell.ai/mcp</code></li>
-              <li>Keyless live evaluation (5 free calls/day): <code>https://api.voxell.ai/mcp/try</code></li>
-              <li>Streamable HTTP MCP Directory &amp; Setup Hub: <a href="https://voxell.ai/mcp/">voxell.ai/mcp/</a> &middot; <a href="https://voxell.ai/forge/">voxell.ai/forge/</a> &middot; <a href="https://voxell.ai/trust/">voxell.ai/trust/</a></li>
+              <li>Primary Streamable HTTP endpoint (10 free calls/day keyless): <code>https://api.voxell.ai/mcp</code></li>
+              <li>Domain-pinned primary-source Spaces: <code>https://voxell.ai/s/sec_edgar_filings/mcp</code> &middot; <code>https://voxell.ai/s/uspto_patents/mcp</code> &middot; <code>https://voxell.ai/s/nasa_technical_reports/mcp</code></li>
+              <li>Live Browser MCP Demo &amp; Hub: <a href="https://voxell.ai/mcp/#mcp-live-demo">voxell.ai/mcp/#mcp-live-demo</a> &middot; <a href="https://voxell.ai/retrieval/">Certified Retrieval Receipts</a> &middot; <a href="https://voxell.ai/trust/">voxell.ai/trust/</a></li>
               <li>13-Model Frontier Contradiction &amp; MCP Leaderboard: <a href="https://voxell.ai/leaderboard/">voxell.ai/leaderboard/</a> &middot; <a href="https://voxell.ai/tools/agent-readiness-checker/">Agent Readiness Checker</a></li>
               <li>Leaderboard &amp; Firewall: <a href="https://voxell.ai/audit/">voxell.ai/audit/</a> &middot; <a href="https://voxell.ai/compare/mcp-token-firewall/">MCP Token Firewall</a> &middot; <a href="https://sovrell.com/">Sovrell Workstation</a></li>
             </ul>
@@ -137,7 +137,7 @@
             <h3>vciy CVE Receipts, Scanner Crusher &amp; VEX MCP</h3>
             <p>Deterministic multi-authority CVE lookups, exact package version checks, upstream fix-commit sibling audits, CycloneDX/OpenVEX KEV checks, and VDR minting.</p>
             <ul class="link-list">
-              <li>Streamable HTTP endpoint: <code>https://app.vciy.com/mcp</code> (canonical <code>https://app.vciy.com/api/v1/mcp</code>)</li>
+              <li>Streamable HTTP endpoint: <code>https://app.vciy.com/api/v1/mcp</code></li>
               <li>13-Model CVE &amp; OpenVEX Safety Leaderboard: <a href="https://vciy.com/leaderboard">vciy.com/leaderboard</a> &middot; <a href="https://vciy.com/verify">vciy.com/verify</a></li>
               <li>Documentation: <a href="https://vciy.com/mcp">vciy.com/mcp</a> &middot; <a href="https://vciy.com/vex">vciy.com/vex</a> &middot; <a href="https://vciy.com/trust">vciy.com/trust</a></li>
               <li>Intelligence surfaces: <a href="https://vciy.com/kev">vciy.com/kev</a> &middot; <a href="https://vciy.com/scoreboard">vciy.com/scoreboard</a> &middot; <a href="https://vciy.com/vdr">vciy.com/vdr</a> &middot; <a href="https://vciy.com/vesper">vciy.com/vesper</a></li>
@@ -146,9 +146,12 @@
         </div>
 
         <h3>Claude Code &amp; OpenAI Codex CLI</h3>
-        <pre><code># Voxell Forge MCP (keyless sandbox or authenticated private spaces)
-claude mcp add --transport http voxell-forge https://api.voxell.ai/mcp/try
-codex mcp add voxell-forge --url https://api.voxell.ai/mcp --bearer-token-env-var FORGE_API_KEY
+        <pre><code># Primary-source Authority MCPs (zero API key required)
+claude mcp add --transport http sec-edgar https://voxell.ai/s/sec_edgar_filings/mcp
+claude mcp add --transport http uspto https://voxell.ai/s/uspto_patents/mcp
+claude mcp add --transport http nasa https://voxell.ai/s/nasa_technical_reports/mcp
+claude mcp add --transport http forge https://api.voxell.ai/mcp
+codex mcp add forge --url https://api.voxell.ai/mcp
 
 # vciy Vulnerability &amp; VEX Intelligence MCP
 claude mcp add --transport http vciy https://app.vciy.com/api/v1/mcp
